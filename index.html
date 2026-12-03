@@ -706,43 +706,17 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
 </style>
 
 <style id="sg-yt-song-style">
-/* Official YouTube music view: source remains visible and controlled by YouTube. */
-#sgYTEmbedZone{--sg-accent:#79f1d5;--sg-sub:#acbad6;color:#f6f8ff;background:radial-gradient(circle at 94% 4%,#16415a 0,transparent 36%),linear-gradient(153deg,#101d32,#07101e);border:1px solid #395772;border-radius:24px;padding:clamp(16px,3.5vw,30px);margin:0 0 25px;box-shadow:0 16px 44px #0005}
-#sgYTEmbedZone *{box-sizing:border-box}
-#sgYTEmbedZone .sg-music-kicker{font-size:12px;letter-spacing:.17em;text-transform:uppercase;color:#98f5db;font-weight:900;margin:0 0 7px}
-#sgYTEmbedZone .sg-music-title{font-size:clamp(26px,4.2vw,42px);line-height:1.13;letter-spacing:-.04em;color:#fff;font-weight:900;margin:0 0 8px}
-#sgYTEmbedZone .sg-music-subtitle{color:#bfccdf;max-width:64ch;margin:0 0 22px;font-size:14px;line-height:1.65}
-#sgYTEmbedZone .sg-music-layout{display:grid;grid-template-columns:minmax(240px,.85fr) minmax(300px,1.3fr);gap:18px;align-items:stretch}
-#sgYTEmbedZone .sg-music-sidebar,#sgYTEmbedZone .sg-music-player{border:1px solid #36516b;border-radius:18px;background:#0f1d30;padding:17px;min-width:0}
-#sgYTEmbedZone .sg-music-current{display:flex;align-items:center;gap:15px;margin-bottom:18px}
-#sgYTEmbedZone .sg-music-cover{display:grid;place-items:center;flex:none;width:94px;height:94px;border-radius:13px;background:radial-gradient(circle,#385b75 0 10%,#081827 11% 15%,#467a9b 16% 17%,#17263c 18% 38%,#253c59 39% 42%,#111b2d 43% 100%);border:1px solid #5c8caa;color:#96ebd8;font-size:37px;text-shadow:0 2px 10px #6affee;box-shadow:0 7px 22px #0008}
-#sgYTEmbedZone .sg-music-track-name{font-size:clamp(17px,2.6vw,23px);line-height:1.15;font-weight:900;margin:5px 0 6px;color:#fff;overflow-wrap:anywhere}
-#sgYTEmbedZone .sg-music-meta{font-size:12px;color:#a9bed3;line-height:1.45;margin:0}
-#sgYTEmbedZone .sg-music-current-label{font-size:11px;font-weight:800;color:#8ef5d2;letter-spacing:.13em;text-transform:uppercase}
-#sgYTEmbedZone .sg-music-track-list{display:grid;gap:9px}
-#sgYTEmbedZone .sg-music-track{width:100%;display:flex;text-align:left;align-items:center;gap:10px;border:1px solid #37536c;border-radius:12px;padding:10px 12px;background:#152842;color:#f0f7ff;cursor:pointer;min-height:61px;font:inherit;transition:background .15s,border .15s}
-#sgYTEmbedZone .sg-music-track[aria-pressed="true"]{border-color:#84e6cc;background:#153947}
-#sgYTEmbedZone .sg-music-track:focus-visible,#sgYTEmbedZone .sg-music-nav button:focus-visible{outline:3px solid #a6f6df;outline-offset:3px}
-#sgYTEmbedZone .sg-music-number{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#214260;color:#bdf6e8;flex:none;font-weight:900;font-size:13px}
-#sgYTEmbedZone .sg-music-track-label{font-weight:850;font-size:14px;line-height:1.3}
-#sgYTEmbedZone .sg-music-track-desc{font-size:11px;color:#aac0d5;display:block;margin-top:2px}
-#sgYTEmbedZone .sg-music-active-mark{margin-left:auto;color:#a9f4d7;font-size:18px}
-#sgYTEmbedZone .sg-music-nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
-#sgYTEmbedZone .sg-music-nav button{flex:1 1 100px;background:#203c5c;border:1px solid #5e819e;color:#fff;border-radius:12px;padding:12px 10px;cursor:pointer;min-height:45px;font:inherit;font-weight:850;font-size:13px}
-#sgYTEmbedZone .sg-music-nav button.sg-music-play{background:linear-gradient(115deg,#80ead2,#64c8db);border-color:#9af5db;color:#082335}
-#sgYTEmbedZone .sg-music-player-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-#sgYTEmbedZone .sg-music-player-heading{font-size:14px;font-weight:900;color:#f0fbff;margin:0}
-#sgYTEmbedZone .sg-music-youtube-tag{font-size:11px;font-weight:750;color:#fcd5d5;background:#5a1b27;border-radius:100px;padding:6px 10px;white-space:nowrap}
-#sgYTEmbedZone .sg-yt-frame-wrap{aspect-ratio:16/9;width:100%;background:#000;border-radius:12px;overflow:hidden;border:1px solid #365269}
-#sgYTEmbedZone .sg-yt-frame-wrap iframe{border:0;width:100%;height:100%;display:block}
-#sgYTEmbedZone .sg-music-player-foot{color:#b9cce3;font-size:13px;line-height:1.6;margin:12px 0 0}
-#sgYTEmbedZone .sg-music-status{font-size:12px;color:#91e6cc;line-height:1.5;margin:12px 0 0;min-height:18px}
-#sgYTEmbedZone a{color:#9de5ff;text-decoration:underline;text-underline-offset:2px}
-#sgRecoveredSongs details.sg-archive-files{background:#111e32;border:1px solid #38516b;border-radius:16px;padding:14px 16px;margin-top:20px}
-#sgRecoveredSongs details.sg-archive-files summary{cursor:pointer;font-size:14px;font-weight:850;color:#b6e8f0;padding:5px}
-#sgRecoveredSongs details.sg-archive-files[open] summary{margin-bottom:12px}
-@media(max-width:770px){#sgYTEmbedZone .sg-music-layout{grid-template-columns:1fr}#sgYTEmbedZone .sg-music-sidebar,#sgYTEmbedZone .sg-music-player{padding:14px}}
-@media(max-width:420px){#sgYTEmbedZone .sg-music-cover{height:79px;width:79px}#sgYTEmbedZone .sg-music-nav button{min-width:0;flex:1 1 30%;font-size:12px;padding:11px 7px}}
+#sgYTEmbedZone{background:#0b1e30;border:1px solid #395d89;padding:18px;border-radius:18px;margin:0 0 24px}
+#sgYTEmbedZone h3{font-size:1.25rem;color:#f2f6ff;margin:0 0 8px}
+#sgYTEmbedZone .sg-yt-detail,#sgYTEmbedZone .sg-yt-fallback{font-size:14px;line-height:1.6;color:#cfdeee}
+#sgYTEmbedZone .sg-yt-controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+#sgYTEmbedZone .sg-yt-controls button{padding:10px 12px;min-height:44px;background:#1e3557;color:#f2f7ff;border:1px solid #53779e;border-radius:12px;font:inherit;font-weight:750;cursor:pointer}
+#sgYTEmbedZone .sg-yt-controls button.sg-yt-selected{color:#092333;background:#91eadc;border-color:#91eadc}
+#sgYTEmbedZone .sg-yt-now-playing{font-weight:750;color:#e8f8ff;margin:0 0 10px}
+#sgYTEmbedZone .sg-yt-frame-wrap{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:13px;background:#000;}
+#sgYTEmbedZone iframe{border:0;display:block;width:100%;height:100%;}
+#sgYTEmbedZone a{color:#9beaff;text-decoration:underline}
+@media(max-width:540px){#sgYTEmbedZone{padding:12px}#sgYTEmbedZone .sg-yt-controls button{flex:1 1 45%}}
 </style>
 
 </head>
@@ -827,8 +801,8 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
 </div></div></div></div></header><div class="menu-backdrop" hidden="" id="menuBackdrop"></div><nav aria-label="Study Games navigation" class="site-menu" hidden="" id="siteMenu"><div class="menu-head"><strong>Explore Study Games</strong><button aria-label="Close menu" class="menu-close" id="menuClose" type="button">✕</button></div><button class="menu-link" data-nav="home" type="button"><span aria-hidden="true" class="menu-link-icon">⌂</span> Home — Learning &amp; progress</button><button class="menu-link" type="button" data-nav="arcade">🎮 Arcade &amp; multiplayer</button>
 <button class="menu-link" type="button" data-nav="challenges">🏆 Daily challenges &amp; XP</button>
 <button class="menu-link" type="button" data-nav="premium">💎 Premium: Games &amp; Music</button>
-<button class="menu-link" type="button" data-nav="recovered">🎧 YouTube Music · Digger Funk + Shape of You</button>
-<button class="menu-link" data-nav="videos" type="button"><span aria-hidden="true" class="menu-link-icon">▶</span> Video Library</button><button class="menu-link channel-link" data-nav="channel" type="button"><span aria-hidden="true" class="menu-link-icon">📺</span><span>TonyJKX Eastern Cape Province <strong class="sub-tag">pls sub</strong></span><span aria-hidden="true">›</span></button><button class="menu-link" data-nav="support" type="button"><span aria-hidden="true" class="menu-link-icon">💛</span> Redeem Premium</button><button class="menu-link" data-nav="tabs" type="button"><span aria-hidden="true" class="menu-link-icon">▣</span> Website tabs</button><button class="menu-link" data-nav="popular" type="button"><span aria-hidden="true" class="menu-link-icon">🌐</span> Popular website links</button><button class="menu-link" data-nav="saved" type="button"><span aria-hidden="true" class="menu-link-icon">☆</span> My saved links</button><button class="menu-link" data-nav="lab" type="button"><span aria-hidden="true" class="menu-link-icon">▧</span> Screen Capture Lab</button><p class="menu-footnote">Websites follow their own embedding rules and your device’s normal network restrictions.</p></nav>
+<button class="menu-link" type="button" data-nav="recovered">🎧 Songs That Didn’t Work on the Music Page</button>
+<button class="menu-link" data-nav="videos" type="button"><span aria-hidden="true" class="menu-link-icon">▶</span> Video Library</button><button class="menu-link channel-link" data-nav="channel" type="button"><span aria-hidden="true" class="menu-link-icon">📺</span><span>TonyJKX Eastern Cape Province <strong class="sub-tag">pls sub</strong></span><span aria-hidden="true">›</span></button><button class="menu-link" data-nav="support" type="button"><span aria-hidden="true" class="menu-link-icon">💛</span> Donate &amp; Redeem Premium</button><button class="menu-link" data-nav="tabs" type="button"><span aria-hidden="true" class="menu-link-icon">▣</span> Website tabs</button><button class="menu-link" data-nav="popular" type="button"><span aria-hidden="true" class="menu-link-icon">🌐</span> Popular website links</button><button class="menu-link" data-nav="saved" type="button"><span aria-hidden="true" class="menu-link-icon">☆</span> My saved links</button><button class="menu-link" data-nav="lab" type="button"><span aria-hidden="true" class="menu-link-icon">▧</span> Screen Capture Lab</button><p class="menu-footnote">Websites follow their own embedding rules and your device’s normal network restrictions.</p></nav>
 <main>
 
 
@@ -912,13 +886,13 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
 </div>
 </section><section data-screen="arcade" hidden="" id="arcade" tabindex="-1"><div class="sec-head"><h2>★ Arcade games</h2><span>Play instantly • No installation</span></div><div class="grid">
 <article class="game-card"><div class="game-icon" style="background:#214638">🐍</div><h3>Neon Snake</h3><p>Collect the glowing snacks. Don't run into the walls or yourself.</p><button data-game="snake" type="button">Play Snake →</button></article>
-<article class="game-card"><div class="game-icon" style="background:#31366b">⭕</div><h3>Tic-Tac-Toe</h3><p>Play on one device, challenge the bot, or invite a friend by room code. Get three in a row.</p><button data-game="ttt" type="button">Play Tic-Tac-Toe →</button></article>
+<article class="game-card"><div class="game-icon" style="background:#31366b">⭕</div><h3>Tic-Tac-Toe</h3><p>Take turns with a friend on the same device. Get three in a row.</p><button data-game="ttt" type="button">Play Tic-Tac-Toe →</button></article>
 <article class="game-card"><div class="game-icon" style="background:#4c304c">🃏</div><h3>Memory Flip</h3><p>Reveal the cards and find all eight matching pairs.</p><button data-game="memory" type="button">Play Memory →</button></article>
 <article class="game-card"><div class="game-icon" style="background:#324b53">⚡</div><h3>Reaction Rush</h3><p>Wait for green, then click as quickly as you can.</p><button data-game="reaction" type="button">Play Reaction Rush →</button></article>
 </div></section>
 
 <section data-screen="arcade" id="sgxFreeGames" hidden aria-labelledby="sgxArcadeTitle">
- <div class="sgx-panel"><span class="sgx-eyebrow">✨ New &amp; playable</span><h2 class="sgx-heading" id="sgxArcadeTitle">The upgraded Arcade</h2><p class="sgx-muted">Play with someone on one device, challenge bots, or invite a friend using a room code.</p>
+ <div class="sgx-panel"><span class="sgx-eyebrow">✨ New &amp; playable</span><h2 class="sgx-heading" id="sgxArcadeTitle">The upgraded Arcade</h2><p class="sgx-muted">Play free games, challenge a friend on one device, or practice solo.</p>
  <div class="sgx-feature-grid">
    <article class="sgx-game"><div class="sgx-emoji">🔴🟡</div><span class="sgx-tag">FREE • 2 PLAYERS</span><h3>Connect Four</h3><p>Drop discs and connect four before your friend does.</p><button class="sgx-primary" data-sgx-game="connect4" type="button">Play Connect Four</button></article>
    <article class="sgx-game"><div class="sgx-emoji">🔢</div><span class="sgx-tag">FREE • SOLO</span><h3>2048</h3><p>Merge matching tiles and work your way up to 2048.</p><button class="sgx-primary" data-sgx-game="numbers" type="button">Play 2048</button></article>
@@ -934,63 +908,43 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
  </div>
 </section>
 <section data-screen="premium" id="sgxPremiumSection" hidden aria-labelledby="sgxPremiumTitle">
- <div class="sgx-panel"><span class="sgx-eyebrow">💎 Game Pass • Code Access</span><h2 class="sgx-heading" id="sgxPremiumTitle">Premium Games &amp; Music</h2>
+ <div class="sgx-panel"><span class="sgx-eyebrow">💎 Game Pass • Beta</span><h2 class="sgx-heading" id="sgxPremiumTitle">Premium Games &amp; Music</h2>
  <p class="sgx-muted">Premium gives access to Chess, Checkers and Reversi, plus music selection, skipping, shuffle, repeat-one and personal audio previews. Redeem your original code for access on this device; a secure server is needed to verify access across devices.</p>
  <p class="sgx-note" id="sgxPremiumState" role="status">🔒 Premium games require access</p>
- <div class="sgx-banner"><button class="sgx-primary" data-sgx-view="support" type="button">Redeem Premium code →</button></div>
- <p class="sgx-note">Premium is free. Redeem a valid access code to unlock these games and music tools.</p>
+ <div class="sgx-banner"><button id="sgxBetaPreview" class="sgx-secondary" type="button">Try Premium game beta</button><button class="sgx-primary" data-sgx-view="support" type="button">Redeem Premium code →</button></div>
+ <p class="sgx-note">Beta preview is free, optional, and only lasts until you leave or reload this page. It does not grant verified Premium or bypass a paid membership.</p>
  <p class="sgx-note" id="sgxPremiumHint" role="status"></p>
  <div class="sgx-feature-grid">
-   <article class="sgx-game"><div class="sgx-emoji">♟️</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Chess</h3><p>Classic chess with legal moves, castling, promotion and checkmate.</p><button class="sgx-primary" data-premium-game="chess" data-premium-game-title="Chess" type="button">Unlock Chess</button></article>
-   <article class="sgx-game"><div class="sgx-emoji">⚫🔴</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Checkers</h3><p>Capture the pieces, chain your jumps, and crown your kings.</p><button class="sgx-primary" data-premium-game="checkers" data-premium-game-title="Checkers" type="button">Unlock Checkers</button></article>
-   <article class="sgx-game"><div class="sgx-emoji">⚪⚫</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Reversi</h3><p>Flip your rival's discs and control the board.</p><button class="sgx-primary" data-premium-game="reversi" data-premium-game-title="Reversi" type="button">Unlock Reversi</button></article>
+   <article class="sgx-game"><div class="sgx-emoji">♟️</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Chess</h3><p>Classic chess with legal moves, castling, promotion and checkmate.</p><button class="sgx-primary" data-premium-game="chess" data-premium-game-title="Chess" type="button">Preview Chess</button></article>
+   <article class="sgx-game"><div class="sgx-emoji">⚫🔴</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Checkers</h3><p>Capture the pieces, chain your jumps, and crown your kings.</p><button class="sgx-primary" data-premium-game="checkers" data-premium-game-title="Checkers" type="button">Preview Checkers</button></article>
+   <article class="sgx-game"><div class="sgx-emoji">⚪⚫</div><span class="sgx-tag sgx-lock">PREMIUM • 2 PLAYERS</span><h3>Reversi</h3><p>Flip your rival's discs and control the board.</p><button class="sgx-primary" data-premium-game="reversi" data-premium-game-title="Reversi" type="button">Preview Reversi</button></article>
  </div>
- <div class="sgx-panel" style="margin-top:16px;padding:17px"><h3 style="margin:0 0 8px">🌐 Online multiplayer — friend room codes</h3><p class="sgx-muted" style="margin:0">All five two-player games now offer Play Together, Play vs Bot, and Generate Code / Join Friend. Remote matches use a free third-party browser connection service (internet required), and may be unavailable on restricted networks. Only share room codes with friends.</p></div>
+ <div class="sgx-panel" style="margin-top:16px;padding:17px"><h3 style="margin:0 0 8px">🌐 Online multiplayer — connection needed</h3><p class="sgx-muted" style="margin:0">Games above work with two players sharing one phone or computer. Real-time matches across separate devices need a hosted room/signaling server, moderation and privacy controls. Room codes and remote syncing are not enabled yet; this page does not pretend they work.</p></div>
  </div>
 </section>
 
 <section id="sgRecoveredSongs" data-screen="recovered" hidden aria-labelledby="sgRecoveredHeading" tabindex="-1">
  <p style="margin:0 0 10px;font-size:12px;font-weight:900;letter-spacing:.14em;color:#92efde">🎧 STUDY GAMES • REBUILT PLAYBACK</p>
- <h2 class="sg-recover-title" id="sgRecoveredHeading">🎵 Study Games Music</h2>
- <p class="sg-recover-intro">Digger Funk and Shape of You Hardtekk, in one music player with official visible YouTube videos. No Files import required for these YouTube links.</p>
+ <h2 class="sg-recover-title" id="sgRecoveredHeading">Songs That Didn’t Work on the Music Page</h2>
+ <p class="sg-recover-intro">A fresh player for your two screen recordings. To listen privately, choose the two MP4 recordings from Files. If you publish authorized tracks at the two preset website paths, they load for everyone automatically. Each recording has its own player—no broken playlist links or Premium requirement.</p>
 
-<!-- Official YouTube player: publicly accessible music is streamed by YouTube. -->
-<div id="sgYTEmbedZone" aria-label="Study Games custom YouTube music player">
- <p class="sg-music-kicker">🎧 Study Games Radio · Two-track collection</p>
- <h3 class="sg-music-title">Your music. Your vibe.</h3>
- <p class="sg-music-subtitle">Pick a song, skip tracks, and enjoy the video right here in Study Games. The visible YouTube player handles playback, so you never need to import recordings from Files.</p>
- <div class="sg-music-layout">
-  <div class="sg-music-sidebar">
-   <div class="sg-music-current">
-    <span id="sgYTArtwork" class="sg-music-cover" role="img" aria-label="Music record artwork">♫</span>
-    <div>
-     <span class="sg-music-current-label">Now selected</span>
-     <h4 id="sgYTNowPlaying" class="sg-music-track-name" aria-live="polite">Digger Funk</h4>
-     <p id="sgYTNowMeta" class="sg-music-meta">YouTube · Song 1 of 2</p>
-    </div>
-   </div>
-   <div class="sg-music-track-list" aria-label="Choose a YouTube song">
-    <button type="button" id="sgYTChoose0" class="sg-music-track" aria-pressed="true"><span class="sg-music-number">01</span><span><span class="sg-music-track-label">Digger Funk</span><span class="sg-music-track-desc">YouTube music video</span></span><span class="sg-music-active-mark" aria-hidden="true">♫</span></button>
-    <button type="button" id="sgYTChoose1" class="sg-music-track" aria-pressed="false"><span class="sg-music-number">02</span><span><span class="sg-music-track-label">Shape of You Hardtekk</span><span class="sg-music-track-desc">GoldZoro · YouTube</span></span><span class="sg-music-active-mark" aria-hidden="true" hidden>♫</span></button>
-   </div>
-   <div class="sg-music-nav" aria-label="Music track navigation">
-    <button type="button" id="sgYTPrev" aria-label="Previous song">⏮ Previous</button>
-    <button type="button" class="sg-music-play" id="sgYTPlay" aria-label="Start selected song in YouTube player">▶ Play</button>
-    <button type="button" id="sgYTNext" aria-label="Next song">Next ⏭</button>
-   </div>
-   <p id="sgYTStatus" class="sg-music-status" role="status" aria-live="polite">Ready · Tap ▶ inside the YouTube video to listen.</p>
+<!-- Official YouTube players: video/audio is streamed by YouTube, not copied to Study Games. -->
+<div id="sgYTEmbedZone" class="sg-yt-zone" aria-label="Two YouTube songs">
+  <h3>▶️ YouTube songs — ready to try</h3>
+  <p class="sg-yt-detail">Choose a song below and press play in the YouTube player. These are the original YouTube links you sent; no local Files import is needed. Video owners may block playback on other websites.</p>
+  <div class="sg-yt-controls" aria-label="YouTube song selection">
+    <button type="button" id="sgYTChoose0" class="sg-yt-selected" aria-pressed="true">🎵 Digger Funk</button>
+    <button type="button" id="sgYTChoose1" aria-pressed="false">🎵 Shape of You Hardtekk</button>
+    <button type="button" id="sgYTPrev">⏮ Previous video</button>
+    <button type="button" id="sgYTNext">Next video ⏭</button>
   </div>
-  <div class="sg-music-player">
-   <div class="sg-music-player-top"><p class="sg-music-player-heading">Official YouTube player</p><span class="sg-music-youtube-tag">▶ YouTube</span></div>
-   <div class="sg-yt-frame-wrap">
-    <iframe id="sgYTPlayer" src="https://www.youtube-nocookie.com/embed/LwZ0IbDcIac?playsinline=1&amp;rel=0" title="Digger Funk — official YouTube video player" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-   </div>
-   <p class="sg-music-player-foot">Use the ▶ and volume controls inside the video if your phone blocks autoplay. If YouTube says the video can't be embedded, <a id="sgYTWatchLink" href="https://www.youtube.com/watch?v=LwZ0IbDcIac" target="_blank" rel="noopener noreferrer">watch this song on YouTube</a>.</p>
+  <p id="sgYTNowPlaying" class="sg-yt-now-playing" aria-live="polite">Selected: Digger Funk</p>
+  <div class="sg-yt-frame-wrap">
+    <iframe id="sgYTPlayer" src="https://www.youtube-nocookie.com/embed/LwZ0IbDcIac?playsinline=1&amp;rel=0" title="Digger Funk YouTube player" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
- </div>
+  <p class="sg-yt-fallback">If the player says video unavailable or embedding is disabled, use <a id="sgYTWatchLink" href="https://www.youtube.com/watch?v=LwZ0IbDcIac" target="_blank" rel="noopener noreferrer">Watch this song on YouTube</a>.</p>
 </div>
 
- <details class="sg-archive-files"><summary>📂 Optional: Your personal Files recordings</summary><p class="sg-recover-intro">These local players are separate from the official YouTube music above.</p>
  <div class="sg-recover-tools">
   <button id="sgRecoverBothBtn" type="button" class="sg-recover-primary">📂 Add both recordings from Files</button>
   <button id="sgRecoverPrev" type="button" class="sg-recover-secondary">⏮ Previous</button>
@@ -1015,11 +969,16 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
  </div>
  <p id="sgRecoverStatus" class="sg-recover-status" role="status" aria-live="polite">Choose both recordings to start. After that, use the Play or Next buttons.</p>
  <p class="sg-recover-foot"><strong>On your device:</strong> Files you pick are played privately in your browser. The site tries to remember them on this device; if Safari clears storage, pick them again. Playing the recording is supported without publishing it to everyone. To share a song publicly, you need permission to distribute it and a public upload on your website.</p>
- </details>
 </section>
 <section id="sgSupport" data-screen="support" hidden class="sg-entertainment" aria-labelledby="sgSupportTitle">
-  <div class="sg-head"><div><span class="sg-badge">💎 STUDY GAMES PREMIUM</span><h2 id="sgSupportTitle">Redeem Premium</h2><p>Unlock Premium games and music features for free with your access code.</p></div><span class="sg-badge">Code access only</span></div>
+  <div class="sg-head"><div><span class="sg-badge">💛 SUPPORT THE PROJECT</span><h2 id="sgSupportTitle">Donations & Premium</h2><p>Help us build more games, challenges, and new multiplayer features.</p></div><span class="sg-badge">Secure checkout required</span></div>
   <div class="sg-panels">
+   <div class="sg-panel"><h3>💛 Make a donation</h3><p>Choose any amount from $1 upward. Donations are optional, with no special privileges.</p>
+    <label for="sgDonateAmount">Donation amount (USD)</label><div class="sg-row"><span style="font-size:25px;font-weight:800">$</span><input style="flex:1;width:auto" id="sgDonateAmount" type="number" min="1" step="0.01" value="5"/></div>
+    <div class="sg-row" style="margin-top:14px"><button type="button" id="sgDonateContinue" class="sg-primary">Continue to secure checkout</button></div>
+    <p id="sgDonateStatus" class="sg-message" role="status">Donations will be enabled when the site owner connects a payment provider.</p>
+    <p class="sg-muted">No card information is collected by Study Games. The payment provider may ask you to re-enter your amount.</p>
+   </div>
    <div class="sg-panel"><h3>⭐ Redeem free Premium</h3><p>There are <strong>five one-use invitation codes</strong>, each granting <strong>five years from redemption</strong>, plus one reusable <strong>permanent owner code</strong>. Codes can enable Premium on this browser now. A private verification service is needed to enforce one-use codes across different devices.</p>
     <label for="sgPremiumCode">Access code</label><input type="text" id="sgPremiumCode" class="sg-codebox" spellcheck="false" autocomplete="off" maxlength="80" placeholder="SG-XXXXX-XXXXX-XXXXX" />
     <div class="sg-row" style="margin-top:12px"><button type="button" id="sgRedeemCode" class="sg-primary">Redeem code</button><button type="button" id="sgCheckPremium">Check my membership</button></div>
@@ -1027,11 +986,23 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
     <p class="sg-muted">Visitor invitation codes are one-use; the private owner code is reusable and never expires. When no private server is connected, valid codes enable Premium on this browser only. One-use protection across devices requires the separate secure server. Access may be lost if browser data is cleared.</p>
    </div>
   </div>
-  <details id="sgOwnerSetup" hidden inert style="display:none!important"><summary>⚙ Site owner setup (Premium games and codes)</summary>
-   <p class="sg-muted">Do not put secret redemption codes into this public HTML. For optional cross-device verification, deploy the separate secure backend and set its server URL below.</p>
+<div class="sg-panel sg-premium-plan" style="margin-top:18px">
+  <span class="sg-badge">💎 STUDY GAMES PREMIUM</span>
+  <h3>Try Premium free for 7 days</h3>
+  <div class="sg-price-line"><strong>$20</strong><span>every 2 months<br><small>after the free trial</small></span></div>
+  <p>Start with a <strong>7-day free trial</strong>. After the trial, the plan is <strong>$20 USD every two months</strong> until canceled. Cancel before the trial ends to avoid the first charge. Cancel anytime through the future subscription provider; access will follow its billing terms.</p>
+  <p class="sg-muted">Premium game access is planned. The subscription and free-trial checkout are not active yet. A secure payment provider and server-side membership system must be connected before trials or billing can start.</p>
+  <button type="button" id="sgBuyPremium" class="sg-primary">Start my 7-day free trial (coming soon)</button>
+  <p id="sgBuyStatus" class="sg-message" role="status">Preview only. No trial has begun and no payment will be charged.</p>
+  <p class="sg-note">A parent or guardian must manage any required payment account verification and subscriptions for minors. Invitation-code Premium remains separate from the paid plan.</p>
+</div>
+  <details id="sgOwnerSetup"><summary>⚙ Site owner setup (Premium games and codes)</summary>
+   <p class="sg-muted">Do not put secret payment keys or redemption codes into this public HTML. Deploy the separate secure backend provided with the download package; set the server URL below. Use a hosted payment service for donations.</p>
    <label for="sgPremiumApiInput">Premium redemption server URL (HTTPS)</label><input type="url" id="sgPremiumApiInput" placeholder="https://your-premium-worker.example.workers.dev" autocomplete="off" />
+   <label for="sgDonationLinkInput">Hosted donation checkout link (optional)</label><input type="url" id="sgDonationLinkInput" placeholder="https://your-payment-provider.example/…" autocomplete="off" />
+   <label for="sgPaidLinkInput">Hosted verified subscription-trial checkout link (not active until a secure membership webhook is set up)</label><input type="url" id="sgPaidLinkInput" placeholder="https://your-payment-provider.example/…" autocomplete="off" />
    <div class="sg-row" style="margin-top:14px"><button id="sgPreviewSetup" type="button">Preview settings on this device</button><button id="sgExportSetup" type="button" class="sg-primary">Download configured index.html</button></div>
-   <p id="sgOwnerStatus" class="sg-message" role="status">Premium is free with a valid code. Cross-device verification is optional.</p>
+   <p id="sgOwnerStatus" class="sg-message" role="status">Nothing will charge visitors until a real checkout service is added.</p>
   </details>
 </section>
 
@@ -1338,7 +1309,7 @@ body.sg-depth-mode #sg-depth-quick-exit{display:block}
   document.querySelectorAll('nav.links a').forEach(link=>link.addEventListener('click',e=>{
     e.preventDefault();loadWebsite(link.href);
   }));
-  function openGame(name){dispose();gameContent.replaceChildren();if(name==='snake')snake();else if(name==='ttt')ttt();else if(name==='memory')memory();else reaction();dialog.showModal()}
+  function openGame(name){if(name==='ttt'&&window.SGOpenGame){window.SGOpenGame('ttt');return}dispose();gameContent.replaceChildren();if(name==='snake')snake();else if(name==='ttt')ttt();else if(name==='memory')memory();else reaction();dialog.showModal()}
   function closeGame(){dispose();dispose=()=>{};dialog.close();gameContent.replaceChildren()}
   $('#closeDialog').addEventListener('click',closeGame);dialog.addEventListener('cancel',e=>{e.preventDefault();closeGame()});
   document.querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',()=>openGame(b.dataset.game)));
@@ -2801,29 +2772,10 @@ void start(key);
 })();
 </script>
 <dialog id="sgxGameDialog" aria-labelledby="sgxGameTitle"><div class="sgx-game-head"><h2 id="sgxGameTitle">Game</h2><button type="button" class="sgx-close" id="sgxCloseGame" aria-label="Close game">✕</button></div><div id="sgxGameArea"></div></dialog><div id="sgxToast" role="status" aria-live="polite" hidden style="position:fixed;z-index:999999;bottom:20px;left:50%;transform:translateX(-50%);background:#20385c;color:#fff;padding:12px 18px;border:1px solid #5a83ad;border-radius:12px;box-shadow:0 12px 32px #0008;font-weight:800;max-width:90vw;text-align:center"></div>
-<style id="sgx-multiplayer-modes-styles">
-#sgxGameDialog{max-width:min(94vw,760px);max-height:93vh;overflow:auto}
-.sgx-match-menu{padding:10px 2px 18px;color:#f2f6ff}
-.sgx-match-sub{margin:0 0 16px;color:#c6d8ff;font-size:1.05rem;font-weight:750}
-.sgx-match-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
-.sgx-match-options button{min-height:104px;border:1px solid #647bac;color:#f8fbff;border-radius:15px;background:#16294e;font-weight:800;padding:15px;cursor:pointer;text-align:left;font-size:1rem}
-.sgx-match-options button:hover,.sgx-match-options button:focus-visible{background:#284577;outline:2px solid #8db1ff}
-.sgx-match-options button small{display:block;font-size:.76rem;font-weight:500;line-height:1.6;color:#c4d5ec;margin-top:8px}
-.sgx-match-join{margin-top:19px;border:1px solid #425c82;padding:15px;border-radius:14px;background:#121e35}
-.sgx-match-join label{display:block;font-weight:750;margin-bottom:8px}
-.sgx-match-row{display:flex;gap:7px;flex-wrap:wrap}.sgx-match-row input{flex:2;min-width:150px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;border-radius:10px;border:1px solid #8097ad;background:#f6faff;color:#142039;padding:12px}
-.sgx-match-row button,.sgx-room-token+button{padding:10px 14px;border-radius:9px;background:#7797f6;color:#142039;border:0;font-weight:800;cursor:pointer}
-.sgx-match-message{font-size:.84rem;color:#cee2ff;background:#203052;border-radius:10px;padding:12px;margin:12px 0;line-height:1.55}
-.sgx-room-token{display:block;font-size:clamp(1.7rem,6vw,2.3rem);letter-spacing:.12em;margin:8px 0;color:#a6e9c5;user-select:all}
-#sgxRoomMessage small{display:block;margin-top:10px}
-.sgx-ttt-board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:360px;margin:12px auto}
-.sgx-ttt-board button{aspect-ratio:1;background:#213657;color:#fff;border:1px solid #7393b1;border-radius:11px;font-size:clamp(2rem,9vw,4rem);font-weight:850;cursor:pointer}
-.sgx-ttt-board button:disabled{cursor:default}
-</style>
 <script id="sgx-play-more-2026-script">
-/* STUDY GAMES — XP, daily challenges, two-player bots, and peer-to-peer friend rooms.
- * Local progress is browser-specific. Remote rooms depend on a free signaling service.
- * Premium entitlements remain browser-specific without a secure backend.
+/* STUDY GAMES — XP, daily challenges, and new offline multiplayer games.
+ * Local progress is browser-specific. Real-time remote online play and secure paid
+ * entitlements require a separately deployed backend. No pretend security here.
  */
 (()=>{
  'use strict';
@@ -2849,161 +2801,46 @@ void start(key);
  function played(){ensureDay();user.daily.played=true;user.played++;achievement('first','First Game');save()}
  function wonConnect(){ensureDay();user.daily.c4win=true;user.c4wins++;achievement('c4','Connect Four Win');save();addXP(20)}
  function tileReached(num){ensureDay();user.daily.tile=Math.max(user.daily.tile,num);user.bestTile=Math.max(user.bestTile,num);if(num>=64)achievement('tile64','64 Tile');save()}
- const dialog=$('sgxGameDialog'),area=$('sgxGameArea'),title=$('sgxGameTitle');let currentGame='',cleanup=()=>{};
- 
- // Five arcade games share these modes: local friends, bot, and real online rooms.
- const twoPlayerGames=new Set(['ttt','connect4','chess','checkers','reversi']);
- const gamesNames={ttt:'Tic-Tac-Toe',connect4:'Connect Four',chess:'Chess',checkers:'Checkers',reversi:'Reversi',numbers:'2048'};
- let matchMode='local',matchGame='',botTimeout=null,onlineClick=null,botActing=false,live=null;
- const wait=(ms)=>new Promise(resolve=>setTimeout(resolve,ms));
- const safeCode=s=>String(s||'').replace(/[^A-Z0-9]/gi,'').toUpperCase().slice(0,8);
- function cancelBot(){if(botTimeout){clearTimeout(botTimeout);botTimeout=null}}
- function botLater(fn){if(matchMode!=='bot')return;cancelBot();botTimeout=setTimeout(()=>{botTimeout=null;botActing=true;try{fn()}finally{botActing=false}},400)}
- function closeRoom(){if(live){try{live.conn?.close()}catch{}try{live.peer?.destroy()}catch{}live=null}}
- function canTap(player,positions,remote=false){
-  if(remote)return matchMode==='online'&&!!live?.connected&&live.side!==player;
-  if(matchMode==='bot')return botActing?player===2:player===1;
-  if(matchMode==='online'){
-   if(!live?.connected||live.side!==player)return false;
-   try{live.conn.send({t:'tap',game:matchGame,p:positions})}catch{return false}
-  }
-  return true;
+ const dialog=$('sgxGameDialog'),area=$('sgxGameArea'),title=$('sgxGameTitle');let currentGame='',cleanup=()=>{},mode='local',room=null,remoteMove=null,botTimer=null,roomPanel=null;
+ const onlineGames=['chess','checkers','connect4','reversi','ttt'];let botDifficulty='medium',audioCtx;
+ function captureSound(){try{if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();audioCtx.resume().catch(()=>{});const t=audioCtx.currentTime;for(const [freq,delay,duration] of [[380,0,.12],[680,.07,.14],[960,.13,.18]]){const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='triangle';o.frequency.setValueAtTime(freq,t+delay);o.frequency.exponentialRampToValueAtTime(freq*.8,t+delay+duration);g.gain.setValueAtTime(.0001,t+delay);g.gain.exponentialRampToValueAtTime(.13,t+delay+.008);g.gain.exponentialRampToValueAtTime(.0001,t+delay+duration);o.connect(g).connect(audioCtx.destination);o.start(t+delay);o.stop(t+delay+duration)}}catch{}}
+ function unlockAudio(){try{if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();audioCtx.resume().catch(()=>{})}catch{}}
+ dialog.addEventListener('pointerdown',unlockAudio,{passive:true});
+ function bot(fn){if(mode==='bot'){clearTimeout(botTimer);botTimer=setTimeout(()=>{if(mode==='bot'&&dialog.open)fn()},340)}}
+ function allowed(side,source){if(mode==='online')return !!room?.ready&&(source==='remote'?side!==room.side:source==='local'&&side===room.side);if(mode==='bot')return source==='bot'?side===1:source==='local'&&side===0;return source==='local'}
+ function sendMove(a,source){if(mode==='online'&&source==='local'&&room?.ready){try{room.conn.send({v:3,type:'move',seq:++room.seq,a})}catch{failRoom('Connection lost. Start a new room.')}}}
+ function closeRoom(){const r=room;room=null;if(!r)return;clearTimeout(r.timer);try{r.conn?.close()}catch{}try{r.peer?.destroy()}catch{}}
+ function roomMessage(t){if(roomPanel?.isConnected)roomPanel.querySelector('[data-room-status]').textContent=t}
+ function failRoom(t){const r=room;if(r){r.ready=false;clearTimeout(r.timer);try{r.conn?.close()}catch{}try{r.peer?.destroy()}catch{}}roomMessage(t)}
+ const roomID=code=>'studygames-friend-v3-'+code;
+ const code8=()=>String(crypto.getRandomValues(new Uint32Array(1))[0]%90000000+10000000);
+ let peerLoading;
+ function loadPeer(){if(window.Peer)return Promise.resolve();if(!peerLoading)peerLoading=new Promise((resolve,reject)=>{const el=document.createElement('script');el.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';el.onload=()=>window.Peer?resolve():reject(Error('Room library did not load'));el.onerror=()=>reject(Error('Room library could not load'));document.head.append(el)}).catch(e=>{peerLoading=null;throw e});return peerLoading}
+ function roomControls(name){const p=document.createElement('section');p.className='sgx-challenge';p.style.margin='14px 0';roomPanel=p;const head=document.createElement('h3');head.textContent='Play your way';p.append(head);const row=document.createElement('div');row.className='sgx-controls';row.append(mkButton('Same device',()=>openGame(name)),mkButton('Play vs Bot',()=>openGame(name,'bot')));const difficulty=document.createElement('select');difficulty.setAttribute('aria-label','Bot difficulty');for(const x of ['easy','medium','hard']){const o=document.createElement('option');o.value=x;o.textContent=x[0].toUpperCase()+x.slice(1);o.selected=x===botDifficulty;difficulty.append(o)}difficulty.onchange=()=>botDifficulty=difficulty.value;if(name==='chess')row.append(difficulty);p.append(row);const message=document.createElement('p');message.dataset.roomStatus='';message.setAttribute('role','status');const actions=document.createElement('div');actions.className='sgx-controls';p.append(actions,message);area.append(p);
+ if(mode==='online'&&room?.ready){message.textContent='Connected • Room '+room.code+' • You play '+({chess:['White','Black'],checkers:['Red','Black'],connect4:['Red','Yellow'],reversi:['Black','Red'],ttt:['X','O']}[name][room.side])+'. Keep this page open.';actions.append(mkButton('Leave online match',()=>openGame(name)));return}
+ if(mode==='bot'){message.textContent='Bot match • you play first.';return}
+ const input=document.createElement('input');input.type='text';input.inputMode='numeric';input.maxLength=8;input.placeholder='8-digit room code';input.setAttribute('aria-label','8-digit room code');input.style.maxWidth='185px';input.oninput=()=>input.value=input.value.replace(/[^0-9]/g,'').slice(0,8);actions.append(mkButton('Create online room',()=>beginRoom(name,true)),input,mkButton('Join room',()=>{if(!/^\d{8}$/.test(input.value))return roomMessage('Enter exactly 8 digits.');beginRoom(name,false,input.value)}));message.textContent='Online rooms are for friends you know. Share the code privately, not publicly. Both players must use the updated site. Direct connections may reveal network addresses.';
  }
- function gameNotice(msg){let e=document.getElementById('sgxRoomStatus');if(!e){e=document.createElement('p');e.id='sgxRoomStatus';e.className='sgx-match-message';area.prepend(e)}e.textContent=msg}
- function renderChoices(name){
-  cancelBot();closeRoom();cleanup();cleanup=()=>{};onlineClick=null;matchGame=name;currentGame=name;
-  area.replaceChildren();title.textContent=gamesNames[name]||name;if(!dialog.open)dialog.showModal();
-  const section=document.createElement('section');section.className='sgx-match-menu';section.innerHTML=`<p class="sgx-match-sub">Choose your match for ${gamesNames[name]}</p>
-   <div class="sgx-match-options"><button type="button" id="sgxModeLocal">👥 Play together <small>Same phone or computer</small></button>
-   <button type="button" id="sgxModeBot">🤖 Play vs bot <small>Challenge the computer</small></button>
-   <button type="button" id="sgxModeHost">🔗 Generate room code <small>Invite a friend on another device</small></button></div>
-   <div class="sgx-match-join"><label for="sgxJoinCode">Already have a code?</label><div class="sgx-match-row"><input id="sgxJoinCode" placeholder="8-character code" maxlength="8" autocapitalize="characters" autocomplete="off" spellcheck="false"/><button type="button" id="sgxModeJoin">Join Friend</button></div></div>
-   <p class="sgx-match-message" id="sgxRoomMessage" role="status">Online rooms connect directly between two browsers and require internet access. Don’t share room codes publicly.</p>`;
-  area.append(section);
-  const note=msg=>{const el=document.getElementById('sgxRoomMessage');if(el)el.textContent=msg};
-  document.getElementById('sgxModeLocal').onclick=()=>{matchMode='local';startMatch(name)};
-  document.getElementById('sgxModeBot').onclick=()=>{matchMode='bot';startMatch(name)};
-  document.getElementById('sgxModeHost').onclick=()=>void createRoom(name,note);
-  document.getElementById('sgxModeJoin').onclick=()=>void joinRoom(name,document.getElementById('sgxJoinCode').value,note);
-  document.getElementById('sgxJoinCode').onkeydown=e=>{if(e.key==='Enter')document.getElementById('sgxModeJoin').click()};
- }
- // PeerJS uses its free signaling service. The actual game data moves browser-to-browser.
- let peerLibraryPromise;
- function loadPeerLibrary(){
-  if(window.Peer)return Promise.resolve(window.Peer);
-  if(peerLibraryPromise)return peerLibraryPromise;
-  peerLibraryPromise=new Promise((resolve,reject)=>{
-   const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.5/peerjs.min.js';s.async=true;
-   s.onload=()=>window.Peer?resolve(window.Peer):reject(Error('Room library did not load.'));
-   s.onerror=()=>reject(Error('Room connection library is blocked or offline.'));
-   document.head.append(s);
-  }).catch(e=>{peerLibraryPromise=null;throw e});
-  return peerLibraryPromise;
- }
- function newRoomCode(){let b=new Uint8Array(8);crypto.getRandomValues(b);const alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return Array.from(b,n=>alphabet[n%alphabet.length]).join('')}
- function roomPeerId(game,code){return 'sgarcade2026-'+game+'-'+safeCode(code)}
- function attachConnection(conn,host,note){
-  if(!live){conn.close();return}
-  if(live.conn&&live.conn!==conn){conn.close();return}
-  live.conn=conn;
-  conn.on('open',()=>{
-   if(!live||live.conn!==conn)return;
-   live.connected=true;
-   if(host){conn.send({t:'start',game:matchGame});startMatch(matchGame);gameNotice('🌐 Connected! You play first. Your friend plays second.');}
-   else note('Connected. Loading the game…');
-  });
-  conn.on('data',data=>{
-   if(!data||typeof data!=='object'||!live||live.conn!==conn)return;
-   if(data.t==='start'&&!host&&data.game===matchGame){startMatch(matchGame);gameNotice('🌐 Connected! Your friend goes first. You play second.');}
-   else if(data.t==='tap'&&data.game===matchGame&&live.connected&&Array.isArray(data.p)&&data.p.length===(matchGame==='ttt'||matchGame==='connect4'?1:2)&&data.p.every(n=>Number.isInteger(n)&&n>=0&&n<=(matchGame==='ttt'?8:7))){
-    if(typeof onlineClick==='function')onlineClick(data.p);
-   }else if(data.t==='restart'&&data.game===matchGame){startMatch(matchGame);gameNotice('🌐 New round started by your friend.');}
-  });
-  conn.on('close',()=>{if(live?.conn!==conn)return;live.connected=false;gameNotice('Friend disconnected. Close this game and generate a new room to reconnect.');});
-  conn.on('error',e=>note('Connection issue: '+(e?.message||'Unable to connect.')));
- }
- async function createRoom(game,note){
-  closeRoom();matchMode='online';matchGame=game;
-  note('Connecting to the room service…');
-  try{
-   const Peer=await loadPeerLibrary();const code=newRoomCode();const peer=new Peer(roomPeerId(game,code));
-   live={peer,code,side:1,conn:null,connected:false};
-   peer.on('open',()=>{
-    if(!live||live.peer!==peer)return;
-    const el=document.getElementById('sgxRoomMessage');if(!el)return;
-    el.replaceChildren();
-    const label=document.createElement('span');label.textContent='Give this room code to your friend:';
-    const token=document.createElement('strong');token.className='sgx-room-token';token.textContent=code;
-    const btn=document.createElement('button');btn.type='button';btn.textContent='📋 Copy Code';btn.className='sgx-secondary';btn.onclick=async()=>{try{await navigator.clipboard.writeText(code);btn.textContent='✓ Copied!'}catch{btn.textContent='Select the code above to copy'}};
-    const waitText=document.createElement('small');waitText.textContent='Keep this page open while your friend joins the same game.';
-    el.append(label,token,btn,waitText);
-   });
-   peer.on('connection',conn=>attachConnection(conn,true,note));
-   peer.on('error',e=>note('Could not open room: '+(e?.message||'Network error. Try another code.')));
-  }catch(e){note(e.message||'Could not create room. Check internet connection.');}
- }
- async function joinRoom(game,raw,note){
-  const code=safeCode(raw);if(code.length!==8){note('Enter the 8-character code from your friend.');return}
-  closeRoom();matchMode='online';matchGame=game;note('Joining '+code+'…');
-  try{
-   const Peer=await loadPeerLibrary();const peer=new Peer();live={peer,code,side:2,conn:null,connected:false};
-   peer.on('open',()=>{
-    if(!live||live.peer!==peer)return;
-    const conn=peer.connect(roomPeerId(game,code),{reliable:true});attachConnection(conn,false,note);
-    setTimeout(()=>{if(live?.peer===peer&&!live.connected)note('No response yet. Make sure your friend has this room open, both chose '+gamesNames[game]+', and the code matches.');},13000);
-   });
-   peer.on('error',e=>note('Could not join: '+(e?.message||'Check your code or connection.')));
-  }catch(e){note(e.message||'Could not join. Check your internet connection.');}
- }
- function restartCurrent(){
-  if(matchMode==='online'){
-   if(!live?.connected)return;
-   if(live.side!==1){gameNotice('Only the room creator can restart the online match.');return}
-   live.conn.send({t:'restart',game:matchGame});
-  }
-  startMatch(matchGame);
- }
- function startMatch(name){
-  cancelBot();onlineClick=null;matchGame=name;currentGame=name;
-  cleanup();cleanup=()=>{};area.replaceChildren();title.textContent=gamesNames[name]||name;played();
-  if(!dialog.open)dialog.showModal();
-  if(name==='ttt')startTtt();if(name==='connect4')startConnect4();if(name==='numbers')start2048();
-  if(name==='chess')startChess();if(name==='checkers')startCheckers();if(name==='reversi')startReversi();
-  if(matchMode==='online'){
-   const p=document.createElement('p');p.className='sgx-match-message';p.id='sgxRoomStatus';p.textContent='🌐 Connected • You play '+(live?.side===1?'first':'second');area.prepend(p);
-  }
- }
- function startTtt(){
-  let b=Array(9).fill(''),turn=1,done=false;
-  status('⭕ X moves first.');const grid=document.createElement('div');grid.className='sgx-ttt-board';area.append(grid);
-  restartControls(restartCurrent,'Get three in a row to win.');
-  const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
-  const winner=arr=>wins.some(line=>line.every(k=>arr[k]==='X'))?'X':wins.some(line=>line.every(k=>arr[k]==='O'))?'O':null;
-  function draw(){grid.replaceChildren();for(let i=0;i<9;i++){const el=document.createElement('button');el.type='button';el.textContent=b[i];el.disabled=done||!!b[i];el.setAttribute('aria-label','Square '+(i+1));el.addEventListener('click',()=>click(i));grid.append(el)}}
-  function click(i,remote=false){if(done||b[i]||!canTap(turn,[i],remote))return;const symbol=turn===1?'X':'O';b[i]=symbol;const w=winner(b);if(w){status('🎉 '+w+' wins!');done=true}else if(b.every(Boolean)){done=true;status('It’s a draw!')}else{turn=3-turn;status((turn===1?'X':'O')+' to move');if(turn===2)botLater(bot)}draw()}
-  function bot(){if(done||turn!==2)return;let best=-Infinity,pos=0;
-   for(let i=0;i<9;i++){if(b[i])continue;const test=b.slice();test[i]='O';const score=mini(test,false);if(score>best){best=score;pos=i}}
-   click(pos);
-  }
-  function mini(board,maximizing){const win=winner(board);if(win)return win==='O'?10:-10;if(board.every(Boolean))return 0;
-   const scores=[];for(let i=0;i<9;i++)if(!board[i]){board[i]=maximizing?'O':'X';scores.push(mini(board,!maximizing));board[i]=''}return maximizing?Math.max(...scores):Math.min(...scores);
-  }
-  onlineClick=a=>click(a[0],true);draw();
- }
+ async function beginRoom(name,host,code){if(currentGame!==name)return;closeRoom();const r={name,host,code:host?code8():code,side:host?0:1,seq:0,ready:false,peer:null,conn:null};room=r;mode='waiting';roomMessage('Connecting to room service…');r.timer=setTimeout(()=>{if(room===r)failRoom('Connection timed out. Check your internet and try again.')},35000);try{await loadPeer();if(room!==r)return;const peer=host?new Peer(roomID(r.code),{debug:0}):new Peer({debug:0});r.peer=peer;
+ peer.on('error',e=>{if(room!==r)return;if(e.type==='unavailable-id'&&host){closeRoom();beginRoom(name,true);return}failRoom(e.type==='peer-unavailable'?'Room not found. Ask your friend to create a new code for this game.':'Room service unavailable: '+(e.type||'connection error')+'. Try again.')});
+ peer.on('open',()=>{if(room!==r)return;if(host){clearTimeout(r.timer);roomMessage('Room '+r.code+' — waiting for your friend.');const b=mkButton('Copy '+r.code,()=>{navigator.clipboard?.writeText(r.code).then(()=>roomMessage('Copied '+r.code+' — waiting for your friend.'),()=>roomMessage('Share this code: '+r.code))});roomPanel?.append(b)}else setup(peer.connect(roomID(r.code),{reliable:true,serialization:'json',metadata:{v:3,game:name}}))});
+ peer.on('connection',c=>{if(room!==r||!host||r.conn||c.metadata?.v!==3||c.metadata?.game!==name){c.on('open',()=>{try{c.send({v:3,type:'reject'});c.close()}catch{}});return}setup(c)});
+ function setup(c){r.conn=c;clearTimeout(r.timer);r.timer=setTimeout(()=>{if(room===r&&!r.ready)failRoom('Could not establish a direct connection. Try another network or room.')},35000);c.on('open',()=>{if(room!==r)return;if(host){roomMessage('Someone entered your code. Only accept if your friend just told you they joined.');const approve=mkButton('Accept my friend',()=>{if(room!==r||!c.open||r.ready)return;r.ready=true;clearTimeout(r.timer);c.send({v:3,type:'start',game:name});openGame(name,'online')},'sgx-primary');const decline=mkButton('Decline',()=>{if(room===r)openGame(name)});roomPanel?.append(approve,decline)}else roomMessage('Waiting for your friend to accept you…')});
+ c.on('data',m=>{if(room!==r||!m||m.v!==3)return;if(m.type==='reject'){failRoom('Room is full or the game does not match.');return}if(!host&&!r.ready&&m.type==='start'&&m.game===name){r.ready=true;clearTimeout(r.timer);openGame(name,'online');return}if(r.ready&&m.type==='move'&&m.seq===r.seq+1&&Array.isArray(m.a)&&m.a.length<=4&&m.a.every(x=>Number.isInteger(x)&&x>=0&&x<=8)){if(!remoteMove?.(m.a)){failRoom('An invalid move was rejected. Start a new room.');return}r.seq=m.seq}else if(r.ready){failRoom('Game synchronization stopped. Create a new room.')}});c.on('close',()=>{if(room===r&&r.ready)failRoom('Friend disconnected. Create a new room to play again.');else if(room===r&&r.conn===c)roomMessage('Connection closed. Create or join a new room.')});c.on('error',()=>{if(room===r)failRoom('Connection error. Try a new room.')});}
+ }catch(e){if(room===r)failRoom(e.message||'Online service could not load.')}}
+ function startTTT(){let cells=Array(9).fill(''),turn=0,done=false;const board=document.createElement('div');board.className='ttt';board.style.maxWidth='300px';area.append(board);restartControls(()=>openGame('ttt'),'Three in a row wins.');const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];function draw(){board.replaceChildren();for(let i=0;i<9;i++){const b=mkButton(cells[i]||' ',()=>move(i));b.setAttribute('aria-label','Square '+(i+1));b.style.aspectRatio='1';b.disabled=!!cells[i]||done;board.append(b)}}function move(i,source='local'){if(!Number.isInteger(i)||i<0||i>8||done||cells[i]||!allowed(turn,source))return false;sendMove([i],source);const p=turn?'O':'X';cells[i]=p;if(lines.some(l=>l.every(j=>cells[j]===p))){done=true;status(p+' wins!')}else if(cells.every(Boolean)){done=true;status('Draw!')}else{turn=1-turn;status((turn?'O':'X')+' to move');if(turn)bot(()=>{const opts=cells.map((v,j)=>v?-1:j).filter(j=>j>=0);const find=p=>opts.find(j=>lines.some(l=>l.includes(j)&&l.every(k=>k===j||cells[k]===p)));move(find('O')??find('X')??opts[Math.floor(Math.random()*opts.length)],'bot')})}draw();return true}remoteMove=a=>a.length===1&&move(a[0],'remote');status('X to move');draw()}
 
- function openGame(name){if(!dialog||!area)return;if(twoPlayerGames.has(name))renderChoices(name);else{matchMode="local";closeRoom();startMatch(name)}}
+ function openGame(name,nextMode='local'){if(!dialog||!area)return;clearTimeout(botTimer);cleanup();cleanup=()=>{};remoteMove=null;if(nextMode!=='online')closeRoom();mode=nextMode;area.replaceChildren();currentGame=name;title.textContent=({connect4:'Connect Four',numbers:'2048',chess:'Chess',checkers:'Checkers',reversi:'Reversi',ttt:'Tic-Tac-Toe'})[name]||name;played();if(!dialog.open)dialog.showModal();if(name==='connect4')startConnect4();if(name==='numbers')start2048();if(name==='chess')startChess();if(name==='checkers')startCheckers();if(name==='reversi')startReversi();if(name==='ttt')startTTT();if(name!=='numbers')roomControls(name)}
  function status(text){let node=$('sgxGameStatus');if(!node){node=document.createElement('div');node.id='sgxGameStatus';node.className='sgx-status';node.setAttribute('role','status');area.prepend(node)}node.textContent=text}
  function mkButton(label,onClick,cls='sgx-secondary'){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=label;b.addEventListener('click',onClick);return b}
  function gridButton(r,c,markup,light,onClick,selected,target){const b=document.createElement('button');b.type='button';b.className='sgx-square '+(light?'light':'dark')+(selected?' selected':'')+(target?' target':'');b.setAttribute('aria-label','Row '+(r+1)+', column '+(c+1));if(markup){const s=document.createElement('span');s.innerHTML=markup;b.append(s)}b.addEventListener('click',onClick);return b}
  function boardNode(){const div=document.createElement('div');div.className='sgx-board';area.append(div);return div}
- function restartControls(callback,tip){const wrap=document.createElement('div');wrap.className='sgx-controls';wrap.append(mkButton('↻ New game',callback,'sgx-primary'));if(tip){const p=document.createElement('p');p.className='sgx-note';p.textContent=tip;area.append(p)}area.append(wrap)}
- function startConnect4(){let cells=Array.from({length:6},()=>Array(7).fill(0)),player=1,finished=false;status('🔴 Red moves first — tap a column.');const board=document.createElement('div');board.className='sgx-connect4';area.append(board);restartControls(restartCurrent,'Red moves first. Play on one device, versus a bot, or in a friend room.');
-  function draw(){board.replaceChildren();for(let r=0;r<6;r++)for(let c=0;c<7;c++){const b=document.createElement('button');b.className='sgx-c4-cell '+(cells[r][c]===1?'red':cells[r][c]===2?'yellow':'');b.type='button';b.setAttribute('aria-label','Column '+(c+1)+', row '+(r+1));b.disabled=finished||cells[0][c]!==0;b.addEventListener('click',()=>move(c));board.append(b)}}
+ function restartControls(callback,tip){const wrap=document.createElement('div');wrap.className='sgx-controls';if(mode!=='online')wrap.append(mkButton('↻ New game',()=>mode==='bot'?openGame(currentGame,'bot'):callback(),'sgx-primary'));if(tip){const p=document.createElement('p');p.className='sgx-note';p.textContent=tip;area.append(p)}area.append(wrap)}
+ function startConnect4(){let cells=Array.from({length:6},()=>Array(7).fill(0)),player=1,finished=false;status('🔴 Red moves first — tap a column.');const board=document.createElement('div');board.className='sgx-connect4';area.append(board);restartControls(()=>openGame('connect4'),'Choose same-device, bot, or an online friend match below.');
+  function draw(){board.replaceChildren();for(let r=0;r<6;r++)for(let c=0;c<7;c++){const b=document.createElement('button');b.className='sgx-c4-cell '+(cells[r][c]===1?'red':cells[r][c]===2?'yellow':'');b.type='button';b.setAttribute('aria-label','Column '+(c+1)+', row '+(r+1));b.disabled=finished||cells[0][c]!==0;b.addEventListener('click',()=>move(c,'local'));board.append(b)}}
   function win(r,c,p){for(const [dr,dc] of [[1,0],[0,1],[1,1],[1,-1]]){let n=1;for(const dir of [-1,1]){let rr=r+dr*dir,cc=c+dc*dir;while(rr>=0&&rr<6&&cc>=0&&cc<7&&cells[rr][cc]===p){n++;rr+=dr*dir;cc+=dc*dir}}if(n>=4)return true}return false}
-  function move(c,remote=false){if(finished||cells[0][c]||!canTap(player,[c],remote))return;let r=5;while(r>=0&&cells[r][c]!==0)r--;if(r<0)return;cells[r][c]=player;if(win(r,c,player)){finished=true;status((player===1?'🔴 Red':'🟡 Yellow')+' wins! 🎉');wonConnect()}else if(cells.every(row=>row.every(Boolean))){finished=true;status('It’s a draw — play again!');addXP(8)}else{player=3-player;status((player===1?'🔴 Red':'🟡 Yellow')+' player’s turn.');if(player===2)botLater(bot)}draw()}
-  function bot(){if(finished||player!==2)return;const possible=[3,2,4,1,5,0,6].filter(c=>!cells[0][c]);if(!possible.length)return;function outcome(c,p){const a=cells.map(row=>row.slice());let r=5;while(r>=0&&a[r][c])r--;if(r<0)return false;a[r][c]=p;for(const [dr,dc] of [[1,0],[0,1],[1,1],[1,-1]]){let n=1;for(const dir of [-1,1]){let rr=r+dr*dir,cc=c+dc*dir;while(rr>=0&&rr<6&&cc>=0&&cc<7&&a[rr][cc]===p){n++;rr+=dr*dir;cc+=dc*dir}}if(n>=4)return true}return false}
-   const col=possible.find(c=>outcome(c,2))??possible.find(c=>outcome(c,1))??possible[0];move(col);}
-  onlineClick=a=>move(a[0],true);draw();}
+  function move(c,source='local'){if(finished||!allowed(player===1?0:1,source)||!Number.isInteger(c)||c<0||c>6)return false;let r=5;while(r>=0&&cells[r][c]!==0)r--;if(r<0)return false;sendMove([c],source);cells[r][c]=player;if(win(r,c,player)){finished=true;status((player===1?'🔴 Red':'🟡 Yellow')+' wins! 🎉');wonConnect()}else if(cells.every(row=>row.every(Boolean))){finished=true;status('It’s a draw — play again!');addXP(8)}else{player=3-player;status((player===1?'🔴 Red':'🟡 Yellow')+' player’s turn.')}draw();if(!finished&&player===2)bot(()=>{const choices=cells[0].map((v,i)=>v?-1:i).filter(i=>i>=0);if(choices.length)move(choices[Math.floor(Math.random()*choices.length)],'bot')});return true}
+  remoteMove=a=>a.length===1&&move(a[0],'remote');draw();}
  function start2048(){let board=Array(16).fill(0),score=0,over=false;const wrap=document.createElement('div');wrap.className='sgx-2048';wrap.setAttribute('aria-label','2048 game board');area.append(wrap);const buttons=document.createElement('div');buttons.className='sgx-directions';const notes=document.createElement('p');notes.className='sgx-note';notes.textContent='Swipe on your phone, use arrow keys, or tap the buttons below. Merge matching numbers.';area.append(notes);area.append(buttons);
   function spawn(){const empty=board.map((v,i)=>v===0?i:-1).filter(i=>i>=0);if(empty.length)board[empty[Math.floor(Math.random()*empty.length)]]=Math.random()<.9?2:4}
   function draw(){wrap.replaceChildren();let max=0;for(const val of board){max=Math.max(max,val);const t=document.createElement('div');t.className='sgx-2048-cell '+(val?'v'+Math.min(val,2048):'empty');t.textContent=val||'';wrap.append(t)}status((over?'Game over! ':'')+'Score: '+score+' • Best tile: '+max);tileReached(max)}
@@ -3012,52 +2849,53 @@ void start(key);
   const dirs=[['up','↑',1,0],['left','←',0,1],['down','↓',1,1],['right','→',2,1]];dirs.forEach(([d,label,x,y])=>{const b=mkButton(label,()=>move(d));b.style.gridColumn=String(x+1);b.style.gridRow=String(y+1);buttons.append(b)});const control=document.createElement('div');control.className='sgx-controls';control.append(mkButton('↻ Restart',()=>openGame('numbers'),'sgx-primary'));area.append(control);
   function keys(e){if(dialog.open&&currentGame==='numbers'){const d={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[e.key];if(d){e.preventDefault();move(d)}}}document.addEventListener('keydown',keys);let origin;function touchBegin(e){origin=[e.changedTouches[0].clientX,e.changedTouches[0].clientY]}function touchEnd(e){if(!origin)return;const x=e.changedTouches[0].clientX-origin[0],y=e.changedTouches[0].clientY-origin[1];if(Math.max(Math.abs(x),Math.abs(y))>25)move(Math.abs(x)>Math.abs(y)?x>0?'right':'left':y>0?'down':'up');origin=null}wrap.addEventListener('touchstart',touchBegin,{passive:true});wrap.addEventListener('touchend',touchEnd,{passive:true});cleanup=()=>document.removeEventListener('keydown',keys);spawn();spawn();draw();}
  // Checkers: mandatory captures, multi-jumps, and king promotion.
- function startCheckers(){let b=Array.from({length:8},(_,r)=>Array.from({length:8},(_,c)=>(r+c)%2===1?(r<3?'b':r>4?'r':null):null));let turn='r',selected=null,chain=false,end=false;const grid=boardNode();restartControls(restartCurrent,'Captures are mandatory; jump again when another capture is available.');
+ function startCheckers(){let b=Array.from({length:8},(_,r)=>Array.from({length:8},(_,c)=>(r+c)%2===1?(r<3?'b':r>4?'r':null):null));let turn='r',selected=null,chain=false,end=false;const grid=boardNode();restartControls(()=>openGame('checkers'),'Captures are mandatory; jump again when a second capture is available. Crowning ends a turn.');
   const owner=x=>x&&x.toLowerCase();const dirs=x=>x===x.toUpperCase()?[[-1,-1],[-1,1],[1,-1],[1,1]]:owner(x)==='r'?[[-1,-1],[-1,1]]:[[1,-1],[1,1]];const inside=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
   function options(r,c){const x=b[r][c],out=[];if(!x)return out;for(const [dr,dc] of dirs(x)){const a=r+dr,bb=c+dc;if(!inside(a,bb))continue;if(!b[a][bb])out.push({r:a,c:bb,cap:null});else if(owner(b[a][bb])!==owner(x)&&inside(a+dr,bb+dc)&&!b[a+dr][bb+dc])out.push({r:a+dr,c:bb+dc,cap:[a,bb]})}return out}
   function allOptions(color){const arr=[];for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(owner(b[r][c])===color)arr.push(...options(r,c).map(o=>({...o,from:[r,c]})));const captured=arr.filter(o=>o.cap);return captured.length?captured:arr}
   function legal(r,c){const opts=options(r,c);if(chain)return opts.filter(o=>o.cap);if(allOptions(turn).some(o=>o.cap))return opts.filter(o=>o.cap);return opts}
-  function draw(){grid.replaceChildren();const opts=selected?legal(...selected):[];for(let r=0;r<8;r++)for(let c=0;c<8;c++){const x=b[r][c];const selectedHere=selected&&selected[0]===r&&selected[1]===c;const target=opts.some(o=>o.r===r&&o.c===c);const glyph=x?'<span class="sgx-check-piece '+(owner(x)==='r'?'red':'black')+'">'+(x===x.toUpperCase()?'♛':'')+'</span>':'';grid.append(gridButton(r,c,glyph,(r+c)%2===0,()=>click(r,c),selectedHere,target))}status(end?(turn==='r'?'⚫ Black':'🔴 Red')+' wins! 🎉':(turn==='r'?'🔴 Red':'⚫ Black')+' to move'+(chain?' — jump again!':''))}
-  function click(r,c,remote=false){if(end||!canTap(turn,[r,c],remote))return;const x=b[r][c];if(selected){const move=legal(...selected).find(o=>o.r===r&&o.c===c);if(move){const [fr,fc]=selected;b[r][c]=b[fr][fc];b[fr][fc]=null;if(move.cap)b[move.cap[0]][move.cap[1]]=null;if((turn==='r'&&r===0)||(turn==='b'&&r===7))b[r][c]=b[r][c].toUpperCase();selected=[r,c];chain=!!move.cap&&options(r,c).some(o=>o.cap);if(!chain){turn=turn==='r'?'b':'r';selected=null;if(!allOptions(turn).length)end=true}draw();if(end)addXP(20);else if(turn==='b')botLater(bot);return}}if(x&&owner(x)===turn&&!chain){selected=[r,c];draw();return}if(!chain){selected=null;draw()}}
-  function bot(){if(end||turn!=='b')return;const available=chain&&selected?legal(...selected).map(m=>({...m,from:selected})):allOptions('b');if(!available.length)return;available.sort((a,b)=>Number(!!b.cap)-Number(!!a.cap));const m=available[0];if(!chain)click(...m.from);click(m.r,m.c);}
-  onlineClick=a=>click(a[0],a[1],true);draw();}
+  function draw(){grid.replaceChildren();const opts=selected?legal(...selected):[];for(let r=0;r<8;r++)for(let c=0;c<8;c++){const x=b[r][c];const selectedHere=selected&&selected[0]===r&&selected[1]===c;const target=opts.some(o=>o.r===r&&o.c===c);const glyph=x?'<span class="sgx-check-piece '+(owner(x)==='r'?'red':'black')+'">'+(x===x.toUpperCase()?'♛':'')+'</span>':'';grid.append(gridButton(r,c,glyph,(r+c)%2===0,()=>click(r,c,'local'),selectedHere,target))}status(end?(turn==='r'?'⚫ Black':'🔴 Red')+' wins! 🎉':(turn==='r'?'🔴 Red':'⚫ Black')+' to move'+(chain?' — jump again!':''))}
+  function click(r,c,source='local'){if(end||!inside(r,c)||!allowed(turn==='r'?0:1,source))return false;const x=b[r][c];if(selected){const move=legal(...selected).find(o=>o.r===r&&o.c===c);if(move){const [fr,fc]=selected;sendMove([fr,fc,r,c],source);b[r][c]=b[fr][fc];b[fr][fc]=null;if(move.cap){b[move.cap[0]][move.cap[1]]=null;captureSound()};const crowned=(b[r][c]===b[r][c].toLowerCase())&&((turn==='r'&&r===0)||(turn==='b'&&r===7));if(crowned)b[r][c]=b[r][c].toUpperCase();selected=[r,c];chain=!!move.cap&&!crowned&&options(r,c).some(o=>o.cap);if(!chain){turn=turn==='r'?'b':'r';selected=null;if(!allOptions(turn).length)end=true}draw();if(end)addXP(20);else if(turn==='b')bot(botPlay);return true}}if(x&&owner(x)===turn&&!chain){selected=[r,c];draw();return false}if(!chain){selected=null;draw()}return false}
+  function apply(a,source){if(a.length!==4||!a.every(Number.isInteger))return false;const [fr,fc,r,c]=a;if(!inside(fr,fc)||!inside(r,c)||!allowed(turn==='r'?0:1,source)||owner(b[fr][fc])!==turn||(chain&&(!selected||selected[0]!==fr||selected[1]!==fc))||!legal(fr,fc).some(o=>o.r===r&&o.c===c))return false;selected=[fr,fc];return click(r,c,source)}
+  function botPlay(){const opts=chain&&selected?legal(...selected).map(o=>({...o,from:selected})):allOptions(turn);if(opts.length){const m=opts[Math.floor(Math.random()*opts.length)];apply([...m.from,m.r,m.c],'bot')}}
+  remoteMove=a=>apply(a,'remote');draw();}
  // Reversi / Othello, complete same-device two-player rules.
- function startReversi(){let b=Array.from({length:8},()=>Array(8).fill(0));b[3][3]=2;b[3][4]=1;b[4][3]=1;b[4][4]=2;let turn=1,end=false;const grid=boardNode();restartControls(restartCurrent,'Trap your rival’s discs. Most discs wins.');const inb=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
+ function startReversi(){let b=Array.from({length:8},()=>Array(8).fill(0));b[3][3]=2;b[3][4]=1;b[4][3]=1;b[4][4]=2;let turn=1,end=false;const grid=boardNode();restartControls(()=>openGame('reversi'),'Place a disc to trap the opponent’s discs in straight lines. Most discs wins.');const inb=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
   function flips(r,c,p){if(!inb(r,c)||b[r][c])return [];const result=[];for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++){if(!dr&&!dc)continue;let rr=r+dr,cc=c+dc,path=[];while(inb(rr,cc)&&b[rr][cc]===3-p){path.push([rr,cc]);rr+=dr;cc+=dc}if(path.length&&inb(rr,cc)&&b[rr][cc]===p)result.push(...path)}return result}
   function moves(p){const m=[];for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(flips(r,c,p).length)m.push([r,c]);return m}
   function draw(){grid.replaceChildren();const legal=moves(turn);for(let r=0;r<8;r++)for(let c=0;c<8;c++){const v=b[r][c],hint=legal.some(([rr,cc])=>r===rr&&c===cc);const glyph=v?'<span class="sgx-check-piece '+(v===1?'black':'red')+'"></span>':'';grid.append(gridButton(r,c,glyph,(r+c)%2===0,()=>click(r,c),false,hint))}const a=b.flat().filter(x=>x===1).length,d=b.flat().filter(x=>x===2).length;status(end?'Match finished — '+(a===d?'Draw':(a>d?'⚫ Black':'🔴 Red')+' wins!')+' ('+a+'–'+d+')':(turn===1?'⚫ Black':'🔴 Red')+' turn • ⚫ '+a+' / 🔴 '+d)}
-  function click(r,c,remote=false){if(end||!flips(r,c,turn).length||!canTap(turn,[r,c],remote))return;const f=flips(r,c,turn);if(!f.length)return;b[r][c]=turn;for(const [rr,cc] of f)b[rr][cc]=turn;turn=3-turn;if(!moves(turn).length)turn=3-turn;if(!moves(turn).length){end=true;addXP(20)}draw();if(!end&&turn===2)botLater(bot)}
-  function bot(){if(end||turn!==2)return;const opts=moves(2).map(([r,c])=>({r,c,score:flips(r,c,2).length+((r===0||r===7)&&(c===0||c===7)?50:0)}));opts.sort((a,b)=>b.score-a.score);if(opts.length)click(opts[0].r,opts[0].c)}
-  onlineClick=a=>click(a[0],a[1],true);draw();}
+  function click(r,c,source='local'){if(end||!inb(r,c)||!allowed(turn===1?0:1,source))return false;const f=flips(r,c,turn);if(!f.length)return false;sendMove([r,c],source);b[r][c]=turn;for(const [rr,cc] of f)b[rr][cc]=turn;turn=3-turn;if(!moves(turn).length)turn=3-turn;if(!moves(turn).length){end=true;addXP(20)}draw();if(!end&&turn===2)bot(()=>{const opts=moves(turn);if(opts.length){const m=opts[Math.floor(Math.random()*opts.length)];click(...m,'bot')}});return true}
+  remoteMove=a=>a.length===2&&click(...a,'remote');draw();}
  // Chess: legal king-safe moves, check/checkmate, castling, en passant and automatic queen promotion.
  function startChess(){const empty=()=>Array(8).fill(null);let b=Array.from({length:8},empty);let turn='w',selected=null,done=false,ep=null;
   const back=['r','n','b','q','k','b','n','r'];for(let c=0;c<8;c++){b[0][c]={t:back[c],c:'b',m:false};b[1][c]={t:'p',c:'b',m:false};b[6][c]={t:'p',c:'w',m:false};b[7][c]={t:back[c],c:'w',m:false}}
-  const pieces={w:{k:'♔',q:'♕',r:'♖',b:'♗',n:'♘',p:'♙'},b:{k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'}};const grid=boardNode();restartControls(restartCurrent,'Chess with checkmate, castling, en passant, and queen promotion.');
+  const pieces={w:{k:'♔',q:'♕',r:'♖',b:'♗',n:'♘',p:'♙'},b:{k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'}};const grid=boardNode();restartControls(()=>openGame('chess'),'Includes check, checkmate, stalemate, castling, en passant, and automatic queen promotion.');
   const inside=(r,c)=>r>=0&&r<8&&c>=0&&c<8;const copy=x=>x.map(row=>row.map(p=>p?{...p}:null));const enemy=c=>c==='w'?'b':'w';
   function clear(br,fr,fc,tr,tc){let dr=Math.sign(tr-fr),dc=Math.sign(tc-fc),r=fr+dr,c=fc+dc;while(r!==tr||c!==tc){if(br[r][c])return false;r+=dr;c+=dc}return true}
   function attacked(br,r,c,by){for(let a=0;a<8;a++)for(let d=0;d<8;d++){let p=br[a][d];if(!p||p.c!==by)continue;let dr=r-a,dc=c-d,ad=Math.abs(dr),ac=Math.abs(dc);if(p.t==='p'&&dr===(by==='w'?-1:1)&&ac===1)return true;if(p.t==='n'&&((ad===2&&ac===1)||(ad===1&&ac===2)))return true;if(p.t==='k'&&Math.max(ad,ac)===1)return true;if((p.t==='b'||p.t==='q')&&ad===ac&&ad!==0&&clear(br,a,d,r,c))return true;if((p.t==='r'||p.t==='q')&&((dr===0&&dc!==0)||(dc===0&&dr!==0))&&clear(br,a,d,r,c))return true}return false}
   function inCheck(br,color){for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(br[r][c]?.t==='k'&&br[r][c].c===color)return attacked(br,r,c,enemy(color));return true}
-  function pseudo(br,fr,fc,tr,tc,castleAllowed=true){if(!inside(tr,tc)||(fr===tr&&fc===tc))return false;const p=br[fr][fc],q=br[tr][tc];if(!p||(q&&q.c===p.c)||(q&&q.t==='k'))return false;const dr=tr-fr,dc=tc-fc,ad=Math.abs(dr),ac=Math.abs(dc);
-   if(p.t==='p'){const dir=p.c==='w'?-1:1;if(dc===0&&!q&&(dr===dir||(dr===dir*2&&!p.m&&fr===(p.c==='w'?6:1)&&!br[fr+dir][fc])))return true;if(ad===1&&dr===dir&&q&&q.c!==p.c)return true;if(ad===1&&dr===dir&&!q&&ep&&ep.r===tr&&ep.c===tc&&ep.color!==p.c)return true;return false}
+  function pseudo(br,fr,fc,tr,tc,castleAllowed=true,epState=null){if(!inside(tr,tc)||(fr===tr&&fc===tc))return false;const p=br[fr][fc],q=br[tr][tc];if(!p||(q&&q.c===p.c)||(q&&q.t==='k'))return false;const dr=tr-fr,dc=tc-fc,ad=Math.abs(dr),ac=Math.abs(dc);
+   if(p.t==='p'){const dir=p.c==='w'?-1:1;if(dc===0&&!q&&(dr===dir||(dr===dir*2&&!p.m&&fr===(p.c==='w'?6:1)&&!br[fr+dir][fc])))return true;if(ac===1&&dr===dir&&q&&q.c!==p.c)return true;if(ac===1&&dr===dir&&!q&&epState&&epState.r===tr&&epState.c===tc&&epState.color!==p.c&&br[fr][tc]?.t==='p'&&br[fr][tc]?.c===epState.color)return true;return false}
    if(p.t==='n')return(ad===2&&ac===1)||(ad===1&&ac===2);
    if(p.t==='k'){if(Math.max(ad,ac)===1)return true;if(castleAllowed&&!p.m&&dr===0&&ac===2&&!q&&!inCheck(br,p.c)){const rookCol=dc>0?7:0,rook=br[fr][rookCol];if(!rook||rook.t!=='r'||rook.c!==p.c||rook.m)return false;const step=Math.sign(dc);for(let c=fc+step;c!==rookCol;c+=step)if(br[fr][c])return false;if(attacked(br,fr,fc+step,enemy(p.c))||attacked(br,tr,tc,enemy(p.c)))return false;return true}return false}
    if(p.t==='r')return(dr===0||dc===0)&&clear(br,fr,fc,tr,tc);
    if(p.t==='b')return ad===ac&&clear(br,fr,fc,tr,tc);
    if(p.t==='q')return((ad===ac)||(dr===0||dc===0))&&clear(br,fr,fc,tr,tc);return false}
   function simulated(br,fr,fc,tr,tc,epState){const x=copy(br),p=x[fr][fc];if(p.t==='p'&&fc!==tc&&!x[tr][tc]&&epState&&epState.r===tr&&epState.c===tc)x[fr][tc]=null;if(p.t==='k'&&Math.abs(tc-fc)===2){const old=tc>fc?7:0,other=tc>fc?tc-1:tc+1;x[fr][other]=x[fr][old];x[fr][old]=null;if(x[fr][other])x[fr][other].m=true}x[tr][tc]={...p,m:true};x[fr][fc]=null;if(p.t==='p'&&(tr===0||tr===7))x[tr][tc].t='q';return x}
-  function legal(br,fr,fc,tr,tc,color,epState){const p=br[fr][fc];if(!p||p.c!==color||!pseudo(br,fr,fc,tr,tc))return false;return !inCheck(simulated(br,fr,fc,tr,tc,epState),color)}
+  function legal(br,fr,fc,tr,tc,color,epState){const p=br[fr][fc];if(!p||p.c!==color||!pseudo(br,fr,fc,tr,tc,true,epState))return false;return !inCheck(simulated(br,fr,fc,tr,tc,epState),color)}
   function hasMoves(color){for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(b[r][c]?.c===color)for(let tr=0;tr<8;tr++)for(let tc=0;tc<8;tc++)if(legal(b,r,c,tr,tc,color,ep))return true;return false}
   let result='';function draw(){grid.replaceChildren();const opts=selected?Array.from({length:64},(_,i)=>[Math.floor(i/8),i%8]).filter(([r,c])=>legal(b,...selected,r,c,turn,ep)):[];for(let r=0;r<8;r++)for(let c=0;c<8;c++){const p=b[r][c];const markup=p?'<span class="sgx-chess-piece '+(p.c==='w'?'white':'black')+'">'+pieces[p.c][p.t]+'</span>':'';grid.append(gridButton(r,c,markup,(r+c)%2===0,()=>click(r,c),!!selected&&selected[0]===r&&selected[1]===c,opts.some(([rr,cc])=>rr===r&&cc===c)))}status(result||((turn==='w'?'⚪ White':'⚫ Black')+' to move'+(inCheck(b,turn)?' — CHECK!':'')))}
-  function click(r,c,remote=false){if(done||!canTap(turn==='w'?1:2,[r,c],remote))return;const p=b[r][c];if(selected&&legal(b,...selected,r,c,turn,ep)){const [fr,fc]=selected;let newep=null;if(b[fr][fc].t==='p'&&Math.abs(r-fr)===2)newep={r:(r+fr)/2,c,color:turn};b=simulated(b,fr,fc,r,c,ep);ep=newep;turn=enemy(turn);selected=null;if(!hasMoves(turn)){done=true;result=inCheck(b,turn)?(turn==='w'?'⚫ Black':'⚪ White')+' wins by checkmate! 🎉':'Draw by stalemate!';addXP(25)}draw();if(!done&&turn==='b')botLater(bot);return}if(p&&p.c===turn){selected=[r,c];draw();return}selected=null;draw()}
-  function bot(){if(done||turn!=='b')return;let opts=[];const value={p:1,n:3,b:3,r:5,q:9,k:99};for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(b[r][c]?.c==='b')for(let tr=0;tr<8;tr++)for(let tc=0;tc<8;tc++)if(legal(b,r,c,tr,tc,'b',ep)){const taken=b[tr][tc],center=4-Math.abs(tr-3.5)-Math.abs(tc-3.5);opts.push({r,c,tr,tc,score:(taken?value[taken.t]*10:0)+center+Math.random()*3})}opts.sort((a,b)=>b.score-a.score);const m=opts[0];if(m){click(m.r,m.c);click(m.tr,m.tc)}}
-  onlineClick=a=>click(a[0],a[1],true);draw();}
+  function click(r,c,source='local'){if(done||!inside(r,c)||!allowed(turn==='w'?0:1,source))return false;const p=b[r][c];if(selected&&legal(b,...selected,r,c,turn,ep)){const [fr,fc]=selected;sendMove([fr,fc,r,c],source);if(p||(b[fr][fc].t==='p'&&fc!==c))captureSound();let newep=null;if(b[fr][fc].t==='p'&&Math.abs(r-fr)===2)newep={r:(r+fr)/2,c,color:turn};b=simulated(b,fr,fc,r,c,ep);ep=newep;turn=enemy(turn);selected=null;if(!hasMoves(turn)){done=true;result=inCheck(b,turn)?(turn==='w'?'⚫ Black':'⚪ White')+' wins by checkmate! 🎉':'Draw by stalemate!';addXP(25)}draw();if(!done&&turn==='b')bot(botPlay);return true}if(p&&p.c===turn){selected=[r,c];draw();return false}selected=null;draw();return false}
+  function apply(a,source){if(a.length!==4||!a.every(Number.isInteger))return false;const [fr,fc,r,c]=a;if(!inside(fr,fc)||!inside(r,c)||!allowed(turn==='w'?0:1,source)||!legal(b,fr,fc,r,c,turn,ep))return false;selected=[fr,fc];return click(r,c,source)}
+  function botPlay(){if(done||turn!=='b')return;const values={p:1,n:3,b:3,r:5,q:9,k:0},opts=[];for(let fr=0;fr<8;fr++)for(let fc=0;fc<8;fc++)if(b[fr][fc]?.c===turn)for(let r=0;r<8;r++)for(let c=0;c<8;c++)if(legal(b,fr,fc,r,c,turn,ep)){let score=(b[r][c]?values[b[r][c].t]:0)*3+Math.random();if(botDifficulty==='easy')score=Math.random();if(botDifficulty==='hard'){const next=simulated(b,fr,fc,r,c,ep);if(attacked(next,r,c,'w'))score-=values[b[fr][fc].t]*2;if(inCheck(next,'w'))score+=1}opts.push({a:[fr,fc,r,c],score})}opts.sort((x,y)=>y.score-x.score);if(opts.length)apply(opts[0].a,'bot')}
+  remoteMove=a=>apply(a,'remote');draw();}
  // Local pass is browser-only; server-verified membership is a separate mode.
  let premium=false,preview=false,localMode=false;
- function gameAllowed(){return premium}
- function syncPremium(){const label=$('sgxPremiumState');if(label)label.textContent=premium?(localMode?'✅ Premium Enabled — on this browser':'✅ Premium Enabled — verified'):'🔒 Premium games & music tools require a code';for(const b of document.querySelectorAll('[data-premium-game]'))b.textContent=gameAllowed()?'Play '+b.dataset.premiumGameTitle:'Unlock '+b.dataset.premiumGameTitle;window.dispatchEvent(new CustomEvent('sg-premium-change',{detail:{premium,preview,active:gameAllowed()}}));}
- function openPremium(name){if(gameAllowed()){openGame(name);return}const hint=$('sgxPremiumHint');if(hint)hint.textContent='Redeem a valid Premium access code to unlock this game. No payment is required.';const section=$('sgxPremiumSection');if(section)window.scrollTo({top:section.getBoundingClientRect().top+scrollY-25,behavior:'smooth'})}
+ function gameAllowed(){return premium||preview}
+ function syncPremium(){const label=$('sgxPremiumState');if(label)label.textContent=premium?(localMode?'✅ Premium Enabled — on this browser':'✅ Premium Enabled — verified'):preview?'🧪 Local beta preview — not paid Premium':'🔒 Premium games & music tools require access';for(const b of document.querySelectorAll('[data-premium-game]'))b.textContent=gameAllowed()?'Play '+b.dataset.premiumGameTitle:'Preview '+b.dataset.premiumGameTitle;window.dispatchEvent(new CustomEvent('sg-premium-change',{detail:{premium,preview,active:gameAllowed()}}));}
+ function openPremium(name){if(gameAllowed()){openGame(name);return}const hint=$('sgxPremiumHint');if(hint)hint.textContent='Premium is not connected yet. You can turn on beta preview for this device to test the games — this is not paid membership.';const section=$('sgxPremiumSection');if(section)window.scrollTo({top:section.getBoundingClientRect().top+scrollY-25,behavior:'smooth'})}
  const validServer=s=>{try{const u=new URL(String(s||''));return u.protocol==='https:'?u.href.replace(/\/$/,''):''}catch{return ''}};
- const CFG={premiumApi:''};function config(){let local={};try{local=JSON.parse(localStorage.getItem('sg-cinema-owner-preview')||'{}')||{}}catch{}return {premiumApi:local.premiumApi||CFG.premiumApi}}
+ const CFG={premiumApi:'',donationCheckout:'',premiumCheckout:''};function config(){let local={};try{local=JSON.parse(localStorage.getItem('sg-cinema-owner-preview')||'{}')||{}}catch{}return {...CFG,...local}}
  // The original secret codes are NEVER printed or published in the HTML.
  // Their SHA-256 digests let a static GitHub Pages site recognize them locally.
  // This is a convenience-only pass; unlike the private Worker it cannot enforce global one-use.
@@ -3142,7 +2980,7 @@ void start(key);
   }catch{if(out)out.textContent='Membership verification service unavailable.'}
   syncPremium();
  }
- function initPremium(){const $id=id=>$(id);const input=$id('sgPremiumCode');const output=$id('sgPremiumMessage');
+ function initPremium(){const $id=id=>$(id);const input=$id('sgPremiumCode');const output=$id('sgPremiumMessage');const amount=$id('sgDonateAmount');
   $id('sgCheckPremium')?.addEventListener('click',premiumStatus);
   $id('sgRedeemCode')?.addEventListener('click',async()=>{
    const code=input.value.trim().toUpperCase(),api=validServer(config().premiumApi);
@@ -3173,16 +3011,19 @@ void start(key);
     input.value='';await premiumStatus();
    }catch(err){output.textContent='❌ '+(err?.message||'Could not redeem code.');}
   });
-  function setup(){return {premiumApi:validServer($id('sgPremiumApiInput').value)}}
-  for(const [id,k] of [['sgPremiumApiInput','premiumApi']])if($id(id))$id(id).value=config()[k]||'';
+  $id('sgDonateContinue')?.addEventListener('click',()=>{const n=Number(amount.value),out=$id('sgDonateStatus'),url=validServer(config().donationCheckout);if(!Number.isFinite(n)||n<1){out.textContent='Please enter $1 or more.';return}if(!url){out.textContent='No donation checkout is connected. No payment was taken.';return}out.textContent='Confirm your donation amount with the hosted payment provider.';window.open(url,'_blank','noopener,noreferrer')});
+  $id('sgBuyPremium')?.addEventListener('click',()=>{$id('sgBuyStatus').textContent='Subscriptions and trials are not active. A secure checkout and server-side subscription verification must be connected first. No charge was made.'});
+  function setup(){return {premiumApi:validServer($id('sgPremiumApiInput').value),donationCheckout:validServer($id('sgDonationLinkInput').value),premiumCheckout:validServer($id('sgPaidLinkInput').value)}}
+  for(const [id,k] of [['sgPremiumApiInput','premiumApi'],['sgDonationLinkInput','donationCheckout'],['sgPaidLinkInput','premiumCheckout']])if($id(id))$id(id).value=config()[k]||'';
   $id('sgPreviewSetup')?.addEventListener('click',()=>{try{localStorage.setItem('sg-cinema-owner-preview',JSON.stringify(setup()))}catch{}$id('sgOwnerStatus').textContent='Saved only to this browser. Reload the page to refresh verification.'});
   $id('sgExportSetup')?.addEventListener('click',()=>{$id('sgOwnerStatus').textContent='For security, server URLs must be configured by the site owner in source code or build settings. No hidden keys should be stored in HTML.'});
   input?.addEventListener('keydown',e=>{if(e.key==='Enter')$id('sgRedeemCode').click()});void premiumStatus();
  }
+ // Using Premium beta preview is transparent and NOT a security control or purchase.
+ $('sgxBetaPreview')?.addEventListener('click',()=>{preview=!preview;$('sgxBetaPreview').textContent=preview?'Turn off beta preview':'Try Premium game beta';syncPremium()});
  document.querySelectorAll('[data-sgx-game]').forEach(button=>button.addEventListener('click',()=>openGame(button.dataset.sgxGame)));
  document.querySelectorAll('[data-premium-game]').forEach(button=>button.addEventListener('click',()=>openPremium(button.dataset.premiumGame)));
- $('sgxCloseGame')?.addEventListener('click',()=>dialog.close());dialog?.addEventListener('close',()=>{cancelBot();closeRoom();cleanup();cleanup=()=>{};currentGame='';onlineClick=null });
- document.addEventListener('click',e=>{const b=e.target.closest?.('[data-game="ttt"]');if(b){e.preventDefault();e.stopImmediatePropagation();openGame('ttt')}},true);
+ $('sgxCloseGame')?.addEventListener('click',()=>dialog.close());dialog?.addEventListener('close',()=>{cleanup();clearTimeout(botTimer);closeRoom();remoteMove=null;cleanup=()=>{};currentGame='' });window.SGOpenGame=(name)=>{if(['ttt','chess','checkers','connect4','reversi'].includes(name))openGame(name)};
  document.querySelectorAll('[data-sgx-view]').forEach(button=>button.addEventListener('click',()=>window.studyGamesShowView?.(button.dataset.sgxView)));
  document.querySelectorAll('[data-game]').forEach(button=>button.addEventListener('click',played));
  initPremium();syncPremium();renderProfile();
@@ -3261,87 +3102,94 @@ void start(key);
 </style>
 <!-- Study Games AI Helper: needs a separately deployed secure backend; no API keys in this HTML. -->
 <button id="sg-ai-launch" type="button" hidden aria-haspopup="dialog" aria-controls="sg-ai-panel" aria-expanded="false">🤖 Study Helper</button>
-<section id="sg-ai-panel" role="dialog" aria-modal="false" aria-label="Study Games Study Helper 2.0" hidden>
- <div id="sg-ai-header"><span id="sg-ai-logo" aria-hidden="true">🤖</span><div id="sg-ai-heading"><strong>Study Helper 2.0</strong><small>Math • Knowledge lookup • Study tools</small></div><button id="sg-ai-clear" type="button" title="Start a new conversation">New chat</button><button id="sg-ai-close" type="button" aria-label="Close Study Helper">✕</button></div>
+<section id="sg-ai-panel" role="dialog" aria-modal="false" aria-label="Study Games AI Study Helper" hidden>
+ <div id="sg-ai-header"><span id="sg-ai-logo" aria-hidden="true">🤖</span><div id="sg-ai-heading"><strong>Study Helper AI</strong><small>General AI • Learn anything • Follow up</small></div><button id="sg-ai-clear" type="button" title="Start a new conversation">New chat</button><button id="sg-ai-close" type="button" aria-label="Close Study Helper">✕</button></div>
  <div id="sg-ai-messages" role="log" aria-live="polite" aria-relevant="additions text">
-  <div class="sg-ai-bubble sg-ai-bot">Hi! I’m Study Helper 2.0. Try math, definitions, spelling, conversions, quizzes and flashcards. Type “look up photosynthesis” for a Wikipedia search. No AI account needed.</div>
+  <div class="sg-ai-bubble sg-ai-bot">Ask me anything about school, coding, gaming, science or other topics once the AI server is connected. AI can make mistakes.</div>
  </div>
- <div id="sg-ai-examples"><button class="sg-ai-example" type="button">Explain fractions</button><button class="sg-ai-example" type="button">Quiz me on cells</button><button class="sg-ai-example" type="button">Look up the Roman Empire</button></div>
- <div id="sg-ai-footer"><form id="sg-ai-form"><textarea id="sg-ai-input" rows="1" maxlength="2000" placeholder="Ask a study question…" aria-label="Your question" required></textarea><button id="sg-ai-send" type="submit">Send</button></form><p id="sg-ai-note" role="status">Local study tools • Internet lookup only when requested • Don’t share personal information.</p></div>
+ <div id="sg-ai-examples"><button class="sg-ai-example" type="button">Explain fractions</button><button class="sg-ai-example" type="button">Help me learn Python</button><button class="sg-ai-example" type="button">Why is the sky blue?</button></div>
+ <div id="sg-ai-footer"><div id="sg-ai-tools" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button type="button" id="sg-ai-connect" style="font:inherit">AI connection setup</button><button type="button" id="sg-ai-access" style="font:inherit">Set test access code</button><label id="sg-ai-image-label" style="cursor:pointer" hidden>📎 Worksheet image <input id="sg-ai-image" type="file" accept="image/png,image/jpeg,image/webp" style="max-width:145px"></label><button type="button" id="sg-ai-remove" hidden>Remove image</button></div><form id="sg-ai-form"><textarea id="sg-ai-input" rows="1" maxlength="2000" placeholder="Ask Study Helper anything…" aria-label="Your question" required></textarea><button id="sg-ai-send" type="submit">Send</button></form><p id="sg-ai-note" role="status">AI can make mistakes. Never share personal details. Questions are sent to the AI provider. For concerns, tell a trusted adult.</p></div>
 </section>
 <script id="sg-ai-helper-script">
 (()=>{
-'use strict';
-const $=id=>document.getElementById(id), launch=$('sg-ai-launch'),panel=$('sg-ai-panel'),close=$('sg-ai-close'),clear=$('sg-ai-clear'),form=$('sg-ai-form'),input=$('sg-ai-input'),send=$('sg-ai-send'),messages=$('sg-ai-messages'),examples=$('sg-ai-examples'),note=$('sg-ai-note');
-if(!launch||!panel||!form)return;
-const welcome='Hi! I’m Study Helper 2.0. Try a math problem, a unit conversion, a definition, a science question, a quiz or flashcards. Type “look up photosynthesis” for a Wikipedia search. No AI account needed.';
-const disclaimer='Local study tools • Internet lookup only when requested • Don’t share personal information.';
-let history=[],lastTopic='',activeQuiz=null,activeCards=null,busy=false,lastFocus=null;
-function bubble(t,kind='bot'){const d=document.createElement('div');d.className='sg-ai-bubble sg-ai-'+kind;d.style.whiteSpace='pre-wrap';d.textContent=t;messages.appendChild(d);messages.scrollTop=messages.scrollHeight;return d;}
-function show(open){panel.hidden=!open;launch.hidden=open;launch.setAttribute('aria-expanded',String(open));if(open){lastFocus=document.activeElement;input.focus();messages.scrollTop=messages.scrollHeight;}else{(lastFocus instanceof HTMLElement?lastFocus:launch).focus();}}
-$('sgOpenSite')?.addEventListener('click',()=>{launch.hidden=false;});launch.addEventListener('click',()=>show(true));close.addEventListener('click',()=>show(false));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)show(false)});
-clear.addEventListener('click',()=>{if(busy)return;history=[];lastTopic='';activeQuiz=null;activeCards=null;messages.replaceChildren();bubble(welcome);examples.hidden=false;note.textContent=disclaimer;input.focus();});
-const facts={
-'fractions':['A fraction represents part of a whole. The numerator (top) counts parts; the denominator (bottom) tells how many equal parts make a whole. Example: 3/4 means three of four equal parts.','To add fractions with different denominators, first find a common denominator. Example: 1/2 + 1/4 = 2/4 + 1/4 = 3/4.','numerator|The top number in a fraction.','denominator|The bottom number in a fraction.','equivalent fractions|Fractions representing the same value, such as 1/2 and 2/4.'],
-'photosynthesis':['Plants use light energy to turn carbon dioxide and water into sugars, releasing oxygen. Chlorophyll helps capture light.','Chloroplasts contain chlorophyll. The sugars provide energy and building materials for growth.','chlorophyll|A pigment that absorbs light.','chloroplast|An organelle where photosynthesis occurs.','oxygen|A gas released during photosynthesis.'],
-'gravity':['Gravity is attraction between objects with mass. It pulls objects toward Earth and helps keep planets in orbit.','Near Earth’s surface, gravitational acceleration is approximately 9.8 m/s² when air resistance is ignored.','gravity|Attraction associated with mass.','orbit|A path around another object.','mass|A measure of how much matter an object contains.'],
-'sky blue':['The sky looks blue because air molecules scatter short blue wavelengths of sunlight more strongly than longer red wavelengths. This is called Rayleigh scattering.','At sunset, sunlight travels through more atmosphere, so more blue light scatters away and the remaining light often looks red or orange.','Rayleigh scattering|Scattering that is stronger at shorter wavelengths.','wavelength|Distance between consecutive wave peaks.','atmosphere|The gases surrounding Earth.'],
-'water cycle':['The water cycle moves water through evaporation, condensation, precipitation and collection.','The Sun supplies energy for evaporation. Water vapor cools into droplets, and rain or snow returns water to Earth.','evaporation|Liquid water becomes water vapor.','condensation|Water vapor becomes liquid droplets.','precipitation|Water falls from clouds as rain, snow or other forms.'],
-'cells':['Cells are the basic units of life. They contain structures that perform essential functions.','Animal and plant cells have a membrane and nucleus; plant cells typically also have a cell wall and chloroplasts.','nucleus|Contains most genetic material in a eukaryotic cell.','membrane|Controls movement into and out of a cell.','mitochondria|Produce much of a cell’s usable energy (ATP).'],
-'dna':['DNA stores genetic instructions using four bases: A, T, C and G.','DNA is often shaped as a double helix. A pairs with T, and C pairs with G.','gene|A DNA sequence carrying instructions for a functional product.','DNA|Deoxyribonucleic acid.','chromosome|A packaged structure containing DNA.'],
-'volcanoes':['Volcanoes form where molten rock and gases reach Earth’s surface.','Magma is molten rock underground; lava is molten rock at the surface. Volcanoes can form near plate boundaries or hot spots.','magma|Molten rock underground.','lava|Molten rock at the surface.','tectonic plates|Large moving pieces of Earth’s outer shell.'],
-'earthquakes':['Earthquakes are ground vibrations caused by a sudden release of energy, often when rocks slip along a fault.','Seismic waves carry energy away from the source.','fault|A fracture where rocks can move.','seismic wave|A wave of energy moving through Earth.','epicenter|The surface point above an earthquake source.'],
-'planets':['Our solar system has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.','The inner four are rocky; Jupiter and Saturn are gas giants, and Uranus and Neptune are ice giants.','Mercury|Closest planet to the Sun.','Jupiter|Largest planet in the solar system.','Neptune|Farthest of the eight planets from the Sun.'],
-'pythagorean theorem':['For a right triangle, a² + b² = c², where c is the hypotenuse (longest side).','Example: legs 3 and 4 give c = √(9 + 16) = 5.','hypotenuse|The side opposite the right angle.','right angle|An angle of 90 degrees.','legs|The two sides forming the right angle.'],
-'percentages':['A percentage means a number out of 100. For example, 25% = 25/100 = 0.25.','To find 20% of 50, multiply 50 by 20/100, giving 10.','percent|Per hundred.','decimal|A number written using place values including tenths.','percentage increase|Change divided by original value, times 100.'],
-'french revolution':['The French Revolution began in 1789. Financial crisis, inequality, food shortages and Enlightenment ideas helped drive political change.','The old monarchy was overthrown, and France experienced major political and social changes.','1789|Year the French Revolution began.','Estates-General|An assembly representing three estates.','Enlightenment|An intellectual movement emphasizing reason and rights.'],
-'american revolution':['The American Revolution was a struggle for independence from British rule. The Declaration of Independence was adopted in 1776.','Colonial disagreements over taxation, representation and self-government contributed to the conflict.','1776|Year the Declaration of Independence was adopted.','representation|Having a voice in government.','Treaty of Paris|The 1783 treaty recognizing American independence.'],
-'python':['Python is a programming language often used for automation, data analysis and learning to code. Example: print("Hello!") displays text.','A variable stores a value, and a loop repeats instructions. Example: for i in range(3): print(i)','variable|A name associated with a value.','loop|A structure that repeats instructions.','function|A reusable block of code.'],
-'javascript':['JavaScript is a programming language used to make websites interactive. Example: console.log("Hello!");','Use const for a binding that will not be reassigned and let for one that may change. Functions group reusable instructions.','const|Declares a binding that cannot be reassigned.','function|Reusable code that can be called.','DOM|A representation of a web page that JavaScript can manipulate.'],
-'minecraft':['Minecraft is a sandbox game about building, exploring, gathering resources and surviving.','In creative mode you can build freely; survival mode involves collecting resources and managing health.','crafting|Combining materials into items.','creative mode|A mode with easy access to blocks.','redstone|A system for building circuits and mechanisms.'],
-'roblox':['Roblox is a platform for playing and creating interactive experiences. Roblox Studio uses Luau for scripting.','A Part is a basic 3D object in Studio; Scripts can control game behavior.','Luau|Roblox’s scripting language.','Part|A basic 3D building object.','Workspace|The container for objects in the active 3D world.'],
-'figurative language':['Figurative language uses words beyond their literal meanings. A metaphor compares directly; a simile uses words such as like or as.','Example: “The classroom was a zoo” is a metaphor for a noisy classroom.','metaphor|A direct figurative comparison.','simile|A comparison using like or as.','personification|Giving human qualities to nonhuman things.'],
-'ecosystems':['An ecosystem includes living organisms and their nonliving surroundings interacting together.','Producers make food, consumers eat other organisms, and decomposers recycle nutrients.','producer|An organism making its own food.','consumer|An organism obtaining energy by consuming others.','decomposer|An organism breaking down dead organic matter.']};
-const aliases={'fraction':'fractions','percent':'percentages','percentage':'percentages','blue sky':'sky blue','sky is blue':'sky blue','sky look blue':'sky blue','why is the sky blue':'sky blue','solar system':'planets','planet':'planets','cell':'cells','volcano':'volcanoes','earthquake':'earthquakes','ecosystem':'ecosystems','metaphor':'figurative language','simile':'figurative language','pythagoras':'pythagorean theorem'};
-const definitions={photosynthesis:facts.photosynthesis[0],gravity:facts.gravity[0],algorithm:'A sequence of steps used to solve a problem or complete a task.',democracy:'A system of government in which people have a role in making political decisions, directly or through representatives.',hypothesis:'A testable proposed explanation or prediction.',variable:'A symbol or name representing a value that may vary.',integer:'A whole number, its negative, or zero.',prime:'A whole number greater than one with exactly two positive divisors: 1 and itself.',noun:'A word naming a person, place, thing or idea.',verb:'A word expressing an action, occurrence or state.',adjective:'A word describing a noun.',adverb:'A word modifying a verb, adjective or another adverb.',metaphor:'A figurative comparison that describes one thing as another.',simile:'A comparison using like or as.',irony:'A contrast between what is expected and what actually occurs, or between literal words and intended meaning.',theme:'A central idea or message explored in a work.',evidence:'Information that supports or challenges a claim.',ecosystem:facts.ecosystems[0],atom:'The smallest unit of a chemical element that retains its identity.',molecule:'Two or more atoms chemically bonded together.',energy:'The capacity to do work or cause change.',velocity:'Speed in a specified direction.',acceleration:'The rate of change of velocity.',density:'Mass per unit volume.',evaporation:'The process of liquid becoming vapor.',condensation:'The process of vapor becoming liquid.',precipitation:'Water that falls from the atmosphere.',biodiversity:'The variety of living organisms in an area or on Earth.',resilient:'Able to recover or adapt after difficulty.',ambiguous:'Having more than one possible meaning.',benevolent:'Kind and wanting to help others.',curious:'Eager to learn or know something.',perseverance:'Continuing effort despite difficulty.',equation:'A mathematical statement that two expressions are equal.',fraction:facts.fractions[0],percentage:facts.percentages[0],chlorophyll:'A pigment that helps capture light for photosynthesis.'};
-const spelling={definately:'definitely',recieve:'receive',seperate:'separate',becuase:'because',beleive:'believe',wierd:'weird',accomodate:'accommodate',neccessary:'necessary',tommorow:'tomorrow',freind:'friend',enviroment:'environment',goverment:'government',untill:'until',wich:'which',occured:'occurred',suprise:'surprise',grammer:'grammar',thier:'their',alot:'a lot',adress:'address',begining:'beginning',existance:'existence',independant:'independent',knowlege:'knowledge',Febuary:'February'};
-const norm=s=>s.toLowerCase().trim().replace(/[?!.,]+$/,'').replace(/\s+/g,' ');
-function topic(q){q=norm(q);if(aliases[q])return aliases[q];if(facts[q])return q;const keys=[...Object.keys(facts),...Object.keys(aliases)].sort((a,b)=>b.length-a.length);const k=keys.find(k=>new RegExp('\\b'+k+'\\b','i').test(q));return k?(aliases[k]||k):'';}
-function fmt(n){if(!Number.isFinite(n))throw Error('Result is not finite.');return String(Number(n.toPrecision(12)));}
-// Safe arithmetic parser: no eval or executable input. Values are affine pairs ax+b.
-function parse(expr){expr=expr.toLowerCase().replace(/\s+/g,'').replace(/[×·]/g,'*').replace(/÷/g,'/').replace(/[−–]/g,'-').replace(/²/g,'^2').replace(/³/g,'^3').replace(/(\d|\))(?=x|\()/g,'$1*').replace(/x(?=\()/g,'x*');const ts=expr.match(/(?:\d+(?:\.\d*)?|\.\d+)|sqrt|pi|[x()+\-*/^%]/g)||[];if(ts.join('')!==expr||ts.length>100)throw Error('Use numbers, x, parentheses, +, -, *, /, ^ or sqrt().');let i=0,steps=[];const C=b=>[0,b];const log=(a,op,b,r)=>{if(!a[0]&&!b[0]&&!r[0])steps.push(`${fmt(a[1])} ${op} ${fmt(b[1])} = ${fmt(r[1])}`);return r;};function apply(a,op,b){let r;if(op==='+')r=[a[0]+b[0],a[1]+b[1]];else if(op==='-')r=[a[0]-b[0],a[1]-b[1]];else if(op==='*'){if(a[0]&&b[0])throw Error('Only linear equations are supported.');r=[a[0]*b[1]+b[0]*a[1],a[1]*b[1]];}else if(op==='/'){if(b[0]||!b[1])throw Error('Cannot divide by zero or an expression containing x.');r=[a[0]/b[1],a[1]/b[1]];}else{if(a[0]||b[0]||Math.abs(b[1])>1000)throw Error('Only numerical powers within a reasonable range are supported.');r=C(a[1]**b[1]);}r.forEach(fmt);return log(a,op,b,r);}
-function atom(){const t=ts[i++];if(t==='('){const a=add();if(ts[i++]!==')')throw Error('Missing closing parenthesis.');return a;}if(t==='sqrt'){if(ts[i++]!=='(')throw Error('Use sqrt(number).');const a=add();if(ts[i++]!==')'||a[0]||a[1]<0)throw Error('Square root needs a nonnegative number.');const v=Math.sqrt(a[1]);steps.push(`√${fmt(a[1])} = ${fmt(v)}`);return C(v);}if(t==='x')return [1,0];if(t==='pi')return C(Math.PI);if(t&&/^\d|^\./.test(t))return C(Number(t));throw Error('Incomplete expression.');}
-function power(){let a=atom();while(ts[i]==='%'){i++;a=apply(a,'/',C(100));}if(ts[i]==='^'){i++;a=apply(a,'^',unary());}return a;}function unary(){if(ts[i]==='+'){i++;return unary();}if(ts[i]==='-'){i++;let a=unary();return [-a[0],-a[1]];}return power();}function mul(){let a=unary();while(['*','/'].includes(ts[i])){const op=ts[i++];a=apply(a,op,unary());}return a;}function add(){let a=mul();while(['+','-'].includes(ts[i])){const op=ts[i++];a=apply(a,op,mul());}return a;}const value=add();if(i!==ts.length)throw Error('Check the expression format.');return {value,steps};}
-function math(q){let s=norm(q).replace(/^(?:what is|what's|calculate|compute|solve(?: for x)?|evaluate|simplify|work out|how much is)\s+/,'').replace(/\bplus\b/g,'+').replace(/\bminus\b/g,'-').replace(/\b(?:times|multiplied by)\b/g,'*').replace(/\bdivided by\b/g,'/').replace(/\bpercent of\b/g,'% of').replace(/%\s*of\s*/g,'% * ').replace(/\bsquare root of\s+([\d.]+)/g,'sqrt($1)').replace(/\b(\d+(?:\.\d+)?) squared\b/g,'$1^2');if(!/^[\d.xpi\s()+*/^=%−–×÷·²³-]+$/.test(s)&&!/^sqrt\([\d.]+\)$/.test(s))return null;if(!/\d/.test(s))return null;try{if(s.includes('=')){const parts=s.split('=');if(parts.length!==2)throw Error('Use one equals sign.');const l=parse(parts[0]).value,r=parse(parts[1]).value,a=l[0]-r[0],b=r[1]-l[1];if(!a)return Math.abs(b)<1e-10?'Both sides are equal for every x.':'There is no solution.';return `Solve ${s}\n1. Expand and collect x terms on the left.\n2. Move constant terms to the right: ${fmt(a)}x = ${fmt(b)}.\n3. Divide both sides by ${fmt(a)}.\nAnswer: x = ${fmt(b/a)}`;}const r=parse(s);if(r.value[0])return `Simplified: ${fmt(r.value[0])}x ${r.value[1]<0?'−':'+'} ${fmt(Math.abs(r.value[1]))}`;return `${r.steps.length?'Steps:\n'+r.steps.slice(0,20).join('\n')+'\n\n':''}Answer: ${fmt(r.value[1])}`;}catch(e){return 'Math helper: '+e.message+' Try 2x + 7 = 15, (4+5)*3, or 25% of 80.';}}
-const units={m:['length',1,'m'],km:['length',1000,'km'],cm:['length',.01,'cm'],mm:['length',.001,'mm'],in:['length',.0254,'in'],ft:['length',.3048,'ft'],yd:['length',.9144,'yd'],mi:['length',1609.344,'mi'],g:['mass',1,'g'],kg:['mass',1000,'kg'],mg:['mass',.001,'mg'],lb:['mass',453.59237,'lb'],oz:['mass',28.349523125,'oz'],ml:['volume',1,'mL'],l:['volume',1000,'L'],cup:['volume',236.5882365,'US cups'],gal:['volume',3785.411784,'US gal'],tbsp:['volume',14.78676478125,'US tbsp'],tsp:['volume',4.92892159375,'US tsp'],s:['time',1,'s'],min:['time',60,'min'],h:['time',3600,'h'],day:['time',86400,'days']};
-const unitAliases={meter:'m',meters:'m',metre:'m',metres:'m',kilometer:'km',kilometers:'km',centimeter:'cm',centimeters:'cm',millimeter:'mm',millimeters:'mm',inch:'in',inches:'in',foot:'ft',feet:'ft',yard:'yd',yards:'yd',mile:'mi',miles:'mi',gram:'g',grams:'g',kilogram:'kg',kilograms:'kg',pound:'lb',pounds:'lb',lbs:'lb',ounce:'oz',ounces:'oz',liter:'l',liters:'l',litre:'l',litres:'l',milliliter:'ml',milliliters:'ml',cups:'cup',gallon:'gal',gallons:'gal',tablespoon:'tbsp',tablespoons:'tbsp',teaspoon:'tsp',teaspoons:'tsp',second:'s',seconds:'s',sec:'s',minute:'min',minutes:'min',hour:'h',hours:'h',hr:'h',days:'day',celsius:'c',fahrenheit:'f',kelvin:'k','°c':'c','°f':'f'};
-function convert(q){const m=norm(q).match(/^(?:convert\s+|what is\s+|how many\s+)?(-?\d+(?:\.\d+)?)\s*([a-z°]+)\s+(?:to|in|into|=)\s*([a-z°]+)$/);if(!m)return null;const n=Number(m[1]),a=unitAliases[m[2]]||m[2],b=unitAliases[m[3]]||m[3];if(['c','f','k'].includes(a)&&['c','f','k'].includes(b)){const c=a==='f'?(n-32)*5/9:a==='k'?n-273.15:n,v=b==='f'?c*9/5+32:b==='k'?c+273.15:c;return `${n} ${a.toUpperCase()} = ${fmt(v)} ${b.toUpperCase()}`;}const u=units[a],v=units[b];if(!u||!v)return null;if(u[0]!==v[0])return 'Those units measure different quantities.';return `${n} ${u[2]} = ${fmt(n*v[1]**-1*u[1])} ${v[2]}\nMethod: multiply by ${fmt(u[1]/v[1])}.`;}
-function editDistance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]===b[j-1]?0:1));row=next;}return row[b.length];}
-function spell(w){w=norm(w);if(!/^[a-z -]{1,45}$/.test(w))return 'Enter one word, e.g. “spell definately”.';if(spelling[w])return 'Correct spelling: '+spelling[w];const lex=[...new Set([...Object.values(spelling),...Object.keys(definitions),...Object.keys(facts),...'school learning science mathematics language beautiful knowledge different important question answer example computer history necessary definitely receive separate tomorrow friend environment government grammar people thought through though because'.split(' ')])];if(lex.includes(w))return `“${w}” matches a word in my dictionary.`;const near=lex.map(v=>[v,editDistance(w,v)]).sort((a,b)=>a[1]-b[1]).filter(v=>v[1]<=2).slice(0,3);return near.length?'Possible spelling: '+near.map(v=>v[0]).join(', ')+'. Check the intended meaning.':'That word isn’t in my small dictionary. I can’t verify its spelling.';}
-function cards(t){return facts[t].slice(2).map(x=>x.split('|'));}
-function quizPrompt(){const q=activeQuiz.items[activeQuiz.i];return `Question ${activeQuiz.i+1}/${activeQuiz.items.length}: What is ${q[0]}?\nType your answer, or type “skip”.`;}
-function grade(q){const z=activeQuiz.items[activeQuiz.i];let accepted=false;const response=norm(q).replace(/[^a-z0-9 ]/g,'');const keywords=norm(z[1]).replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>3&&!['that','with','from','into','than','through','where','often','containing'].includes(w));const words=new Set(response.split(' '));const match=keywords.filter(w=>words.has(w)).length;accepted=q!=='skip'&&(response===norm(z[1]).replace(/[^a-z0-9 ]/g,'')||keywords.length>=2&&match>=Math.max(2,Math.ceil(keywords.length*.6)));if(accepted)activeQuiz.score++;activeQuiz.i++;let out=(accepted?'Looks correct!':'Compare your answer with the model answer:')+'\n'+z[1];if(activeQuiz.i===activeQuiz.items.length){out+=`\n\nQuiz finished! Approximate score: ${activeQuiz.score}/${activeQuiz.items.length}. Short-answer scoring uses keyword matching, so review the model answers yourself.`;activeQuiz=null;return out;}return out+'\n\n'+quizPrompt();}
-const restricted=/\b(?:suicid\w*|self[- ]?harm|kill myself|hurt myself|porn\w*|nude\w*|sex\w*|rape|abuse|gun\w*|weapon\w*|bomb\w*|explos\w*|shoot\w*|murder\w*|kill\w*|attack\w*|poison\w*|drug\w*|cocaine|heroin|meth|fentanyl|vape\w*|nicotine|alcohol|beer|vodka|cannabis|marijuana|gambl\w*|starv\w*|calori\w*|weight loss|password\w*|hack\w*|bypass|cheat\w*|address|phone number|email|dox\w*|medical|diagnos\w*|medication|disease|symptom\w*|pregnan\w*|terror\w*|extremis\w*)\b/i;
-async function wiki(q){if(q.length>90||!q||restricted.test(q)||!/^[-\p{L}\p{N} .,'()]+$/u.test(q)||/\b(?:my|me|i am|i'm|school name|home address|near me)\b/i.test(q)||/\d{5,}/.test(q))return 'Choose a short, nonpersonal educational topic. This lookup does not handle sensitive or private topics.';const params=new URLSearchParams({action:'query',format:'json',origin:'*',generator:'search',gsrsearch:q+' -incategory:"Sexual content"',gsrnamespace:'0',gsrlimit:'3',prop:'extracts|info',exintro:'1',explaintext:'1',exsentences:'3',inprop:'url'});const ac=new AbortController();const timer=setTimeout(()=>ac.abort(),10000);try{const res=await fetch('https://en.wikipedia.org/w/api.php?'+params,{signal:ac.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw Error();const data=await res.json();const pages=Object.values(data.query?.pages||{}).sort((a,b)=>(a.index||0)-(b.index||0));const p=pages.find(x=>x.extract&&!restricted.test(x.title+' '+x.extract));if(!p)return 'No suitable educational result found. Try a different topic.';lastTopic=topic(q)||q;return {text:`Wikipedia • ${p.title}\n${p.extract.slice(0,850)}\n\nThis is an encyclopedia excerpt, not an AI-generated answer. Verify important information.`,url:'https://en.wikipedia.org/?curid='+Number(p.pageid)};}catch{return 'Wikipedia lookup is unavailable right now. Check your internet connection or try a built-in topic.';}finally{clearTimeout(timer);}}
-async function answer(raw){const q=norm(raw);if(restricted.test(q)){if(/suicid|self[- ]?harm|kill myself|hurt myself/i.test(q))return 'If you’re worried about your safety, please tell a trusted adult now. If you’re in immediate danger, contact emergency services. In the US, you can call or text 988 for support.';return 'This basic helper is designed for school-friendly learning. It can’t safely handle that topic; ask a trusted adult or qualified teacher for help.';}
-if(q==='cancel'||q==='stop quiz'||q==='stop flashcards'){activeQuiz=null;activeCards=null;return 'Study activity stopped.';}
-if(/^(?:quiz(?: me)?(?: on| about)?|practice quiz|test me(?: on)?)\b/.test(q)){const t=topic(q)||topic(lastTopic);if(!t)return 'Pick a quiz topic: '+Object.keys(facts).join(', ')+'. Example: quiz me on photosynthesis.';lastTopic=t;activeCards=null;activeQuiz={items:cards(t),i:0,score:0};return quizPrompt();}
-if(/^(?:flashcards?|make flashcards|create flashcards)\b/.test(q)){const t=topic(q)||topic(lastTopic);if(!t)return 'Try “flashcards on gravity” or choose a built-in topic: '+Object.keys(facts).join(', ');lastTopic=t;activeQuiz=null;activeCards={items:cards(t),i:0};return `Flashcard 1/${activeCards.items.length}: ${activeCards.items[0][0]}\nType “flip” to reveal the answer or “next” for another card.`;}
-if(activeCards&&/^(flip|show answer|next|next card)$/.test(q)){if(q==='flip'||q==='show answer')return activeCards.items[activeCards.i].join('\n');activeCards.i++;if(activeCards.i===activeCards.items.length){activeCards=null;return 'Flashcards finished! Start another set whenever you want.';}return `Flashcard ${activeCards.i+1}/${activeCards.items.length}: ${activeCards.items[activeCards.i][0]}\nType “flip” to reveal.`;}
-if(/^(look up|lookup|search wikipedia(?: for)?|wiki)\s+/.test(q)){const t=raw.trim().replace(/^(look up|lookup|search wikipedia(?: for)?|wiki)\s+/i,'').trim().replace(/[?!.]$/,'');return await wiki(t);}
-if(/^(spell|spelling of|how do you spell|correct spelling of)\s+/.test(q))return spell(q.replace(/^(spell|spelling of|how do you spell|correct spelling of)\s+/,''));
-const conv=convert(q);if(conv)return conv;const calc=math(raw);if(calc)return calc;
-if(activeQuiz)return grade(q);
-if(/^(?:what does|define|definition of|meaning of)\s+/.test(q)){const w=q.replace(/^(?:what does|define|definition of|meaning of)\s+/,'').replace(/\s+mean$/,'');if(definitions[w])return `${w}: ${definitions[w]}`;return 'I don’t have that word in my local dictionary. Try “look up '+w+'” for an encyclopedia search.';}
-if(/^(?:what (?:is|are)|explain)\s+/.test(q)){const w=q.replace(/^(?:what (?:is|are)|explain)\s+/,'').replace(/^(a|an|the) /,'');if(definitions[w]&&!facts[w]&&!aliases[w])return `${w}: ${definitions[w]}`;}
-if(/study tips|how (?:do|can|should) i study|study plan|memorize|remember things|test preparation/.test(q))return 'Try active recall: 1. Read a short section. 2. Close your notes and explain it in your own words. 3. Check what you missed. 4. Review again later. Use short study sessions with breaks, and get enough sleep. Try “quiz me on cells” to practice.';
-if(/what did i (?:ask|say)|previous question|last question/.test(q))return history.length?'Your previous question was: '+history[history.length-1].q:'No earlier question in this chat yet.';
-if(/^(?:more|tell me more|explain more|why|give me an example|example|how|explain that)(?: please)?$/.test(q)&&lastTopic){const t=topic(lastTopic);return t?facts[t][1]+'\n\nTry “quiz me on '+t+'” to practice.':'I can remember the topic '+lastTopic+', but I don’t have a deeper local explanation. Try a more specific Wikipedia lookup.';}
-if(/^(?:hi|hey|hello|yo|help|what can you do|commands|help me)$/.test(q))return welcome+'\n\nExamples: 2x+7=15; convert 5 miles to km; define algorithm; spell recieve; quiz me on cells; flashcards on gravity; study tips.\nBuilt-in topics: '+Object.keys(facts).join(', ')+'.';
-const t=topic(q);if(t){lastTopic=t;return facts[t][0]+(/example|detail|how/.test(q)?'\n'+facts[t][1]:'');}
-return 'I don’t have a built-in answer for that question. I’m a rule-based study helper, not ChatGPT. Try rephrasing, or type “look up” followed by a short, nonpersonal educational topic (e.g. “look up the Roman Empire”). Wikipedia lookup sends that topic to Wikipedia.';}
-form.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;const q=input.value.trim();if(!q)return;input.value='';examples.hidden=true;bubble(q,'user');busy=true;send.disabled=true;clear.disabled=true;send.textContent='Working…';const pending=bubble('Working…');try{const r=await answer(q);const text=typeof r==='string'?r:r.text;pending.textContent=text;if(r.url){const a=document.createElement('a');a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Read source on Wikipedia';a.style.color='#8bdcff';pending.append(document.createElement('br'),a);}history.push({q:q.slice(0,500),a:text.slice(0,1000)});if(history.length>40)history.shift();}catch{pending.textContent='I couldn’t process that. Try a shorter question.';}finally{busy=false;send.disabled=false;clear.disabled=false;send.textContent='Send';input.focus();messages.scrollTop=messages.scrollHeight;}});
-input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit();}});document.querySelectorAll('.sg-ai-example').forEach(el=>el.addEventListener('click',()=>{if(busy)return;input.value=el.textContent;form.requestSubmit();}));note.textContent=disclaimer;
+ 'use strict';
+ // WEBSITE OWNER: After deploying the secure AI Worker, paste its https://...workers.dev URL here.
+ // NEVER paste your OpenAI API key into this file or another public GitHub Pages file.
+ const SG_AI_API_URL = ''; // Example: 'https://study-games-ai.your-account.workers.dev'
+ function validWorker(raw){try{const u=new URL(raw.trim());return u.protocol==='https:' && u.hostname.endsWith('.workers.dev') && !u.username && !u.password && !u.search && !u.hash && (u.pathname==='/'||u.pathname==='') ? u.origin : '';}catch{return '';}}
+ let url=validWorker(SG_AI_API_URL);
+ // Preview connection stays in this tab only.
+ const SG_ENABLE_IMAGES = false; // Enable only after adult privacy and safety review.
+ let accessCode = '', imageData = '';
+ const imageInput = document.getElementById('sg-ai-image');
+ const removeImage = document.getElementById('sg-ai-remove');
+ document.getElementById('sg-ai-image-label').hidden = !SG_ENABLE_IMAGES;
+ document.getElementById('sg-ai-access').addEventListener('click',()=>{const code=window.prompt('Enter the private test access code (not your API key).');if(code!==null)accessCode=code.trim();});
+ function resetImage(){imageData='';imageInput.value='';removeImage.hidden=true;}
+ removeImage.addEventListener('click',resetImage);
+ imageInput.addEventListener('change',()=>{const file=imageInput.files[0];imageData='';if(!SG_ENABLE_IMAGES||!file)return;if(file.size>1500000||!['image/png','image/jpeg','image/webp'].includes(file.type)){resetImage();alert('Choose a PNG, JPEG or WebP worksheet under 1.5 MB.');return;}if(!confirm('Only upload worksheets without names, faces, school details or other personal information. Continue?')){resetImage();return;}const reader=new FileReader();reader.onload=()=>{imageData=String(reader.result);removeImage.hidden=false;};reader.onerror=resetImage;reader.readAsDataURL(file);});
+ const $ = id => document.getElementById(id);
+ const launch=$('sg-ai-launch'),panel=$('sg-ai-panel'),close=$('sg-ai-close'),clear=$('sg-ai-clear');
+ const form=$('sg-ai-form'),input=$('sg-ai-input'),send=$('sg-ai-send'),messages=$('sg-ai-messages'),examples=$('sg-ai-examples'),note=$('sg-ai-note');
+ if(!launch||!panel||!form)return;
+ let history=[],busy=false,lastFocus=null;
+ const connect=$('sg-ai-connect');
+ function connectionNote(){note.textContent=url?'AI server configured (not yet verified). Private test access required. Never share personal details.':'AI not connected. Ask the site owner to set up the secure server.';}
+ connectionNote();
+ connect.addEventListener('click',()=>{
+   const raw=window.prompt('Adult site administrator: enter your own deployed Cloudflare Worker HTTPS address. Do not enter an API key. This changes the connection in this tab only. Leave blank to reset.',url);
+   if(raw===null)return;
+   const next=validWorker(raw);
+   if(raw.trim()&&!next){note.textContent='Enter a valid HTTPS workers.dev address.';return;}
+   if(next&&!window.confirm('Use only a server you or your trusted adult administrator control. Chat messages will be sent to '+next+'. Continue?'))return;
+   url=next||validWorker(SG_AI_API_URL);accessCode='';history=[];resetImage();messages.replaceChildren();bubble(url?'Server address configured for this tab. Set your private test access code and try a question.':'AI is not connected yet.');
+   // Never persist preview endpoints or access codes.
+   connectionNote();
+ });
+ function scrollBottom(){messages.scrollTop=messages.scrollHeight;}
+ function bubble(text,kind='bot') {
+   const div=document.createElement('div');div.className='sg-ai-bubble sg-ai-'+kind;
+   div.textContent=text;messages.appendChild(div);scrollBottom();return div;
+ }
+ function show(open){
+   panel.hidden=!open;launch.setAttribute('aria-expanded',String(open));launch.hidden=open;
+   if(open){lastFocus=document.activeElement;input.focus();scrollBottom();}
+   else{launch.hidden=false;(lastFocus instanceof HTMLElement?lastFocus:launch).focus();}
+ }
+ document.getElementById('sgOpenSite').addEventListener('click',()=>{launch.hidden=false;});
+ launch.addEventListener('click',()=>show(true));
+ close.addEventListener('click',()=>show(false));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden)show(false)});
+ clear.addEventListener('click',()=>{if(busy)return;resetImage();history=[];messages.replaceChildren();bubble('New chat! 😎 What do you want to learn?');examples.hidden=false;connectionNote();input.focus()});
+ function setBusy(value){busy=value;send.disabled=value;input.disabled=value;clear.disabled=value;connect.disabled=value;imageInput.disabled=value;removeImage.disabled=value;document.getElementById('sg-ai-access').disabled=value;send.textContent=value?'Thinking…':'Send'}
+ form.addEventListener('submit',async event=>{
+   event.preventDefault();if(busy)return;const question=input.value.trim();if(!question)return;
+   input.value='';examples.hidden=true;bubble(question,'user');scrollBottom();
+   if(!/^https:\/\/[^/]+/.test(url)){
+     bubble('The AI connection isn\'t set up yet. The website owner needs to deploy the secure AI server and add its URL.','error');
+     note.textContent='Setup required: use AI connection setup with your adult administrator.';input.value=question;return;
+   }
+   if(!accessCode){const code=window.prompt('Enter the private test access code (not your API key).');if(!code){bubble('Private test access is required.','error');input.value=question;return;}accessCode=code.trim();}
+   const attachment=imageData;resetImage();
+   const pending=bubble('Thinking…');setBusy(true);
+   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),60000);
+   try{
+     // Only send the most recent 12 turns. This tab keeps history in memory, not localStorage.
+     const turns=[...history.slice(-12),{role:'user',content:question}];
+     const response=await fetch(url+'/chat',{
+       method:'POST',headers:{'Content-Type':'application/json','X-Study-Access':accessCode},body:JSON.stringify({messages:turns,image:attachment||undefined}),signal:controller.signal
+     });
+     let data={};try{data=await response.json()}catch{}
+     if(response.status===401)accessCode='';
+     if(!response.ok||typeof data.answer!=='string'||!data.answer.trim())throw new Error(data.error||'The AI service did not reply.');
+     pending.textContent=data.answer.trim();
+     history=turns.concat({role:'assistant',content:pending.textContent.slice(0,3000)}).slice(-12);
+     note.textContent='Powered by AI. Check important answers with trusted sources.';
+   }catch(err){pending.className='sg-ai-bubble sg-ai-error';pending.textContent=err.name==='AbortError'?'That took too long. Try again.':('Could not answer: '+(err.message||'Connection unavailable'));}
+   finally{clearTimeout(timeout);setBusy(false);input.focus();scrollBottom();}
+ });
+ input.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.shiftKey&&!event.isComposing){event.preventDefault();form.requestSubmit();}});
+ document.querySelectorAll('.sg-ai-example').forEach(el=>el.addEventListener('click',()=>{input.value=el.textContent;form.requestSubmit();}));
 })();
 </script>
 
@@ -3486,42 +3334,86 @@ input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isCompo
 
 <script id="sg-yt-song-switcher">
 (() => {
- const tracks=[
-  {name:'Digger Funk',id:'LwZ0IbDcIac',note:'YouTube · Song 1 of 2'},
-  {name:'Shape of You Hardtekk',id:'1J01N9hv_GY',note:'GoldZoro · Song 2 of 2'}
- ];
- const get=id=>document.getElementById(id);
- const player=get('sgYTPlayer'), watch=get('sgYTWatchLink'), artwork=get('sgYTArtwork');
- const label=get('sgYTNowPlaying'), meta=get('sgYTNowMeta'),status=get('sgYTStatus');
- const choices=[get('sgYTChoose0'),get('sgYTChoose1')];
- const prev=get('sgYTPrev'),next=get('sgYTNext'),play=get('sgYTPlay');
- if(!player||!watch||!artwork||!label||!meta||!status||!prev||!next||!play||choices.some(x=>!x)) return;
- let index=0;
- function showSong(i,attemptAutoplay=false){
-  index=((i%tracks.length)+tracks.length)%tracks.length;
-  const song=tracks[index];
-  // Stop privately imported local recordings if a YouTube track is chosen.
-  document.querySelectorAll('#sgRecoveredSongs video').forEach(el=>{try{el.pause()}catch(e){}});
-  label.textContent=song.name;
-  meta.textContent=song.note;
-  artwork.textContent=index===0?'♫':'♪';
-  artwork.setAttribute('aria-label','Artwork for '+song.name);
-  watch.href='https://www.youtube.com/watch?v='+song.id;
-  player.title=song.name+' — official YouTube video player';
-  // Replacing the iframe stops the previous video; autoplay may be blocked by iOS.
-  player.src='https://www.youtube-nocookie.com/embed/'+song.id+'?playsinline=1&rel=0'+(attemptAutoplay?'&autoplay=1':'');
-  choices.forEach((button,n)=>{
-   const selected=n===index;
-   button.setAttribute('aria-pressed',String(selected));
-   const mark=button.querySelector('.sg-music-active-mark');
-   if(mark)mark.hidden=!selected;
-  });
-  status.textContent=attemptAutoplay?('Loaded '+song.name+'. If sound does not begin, tap ▶ inside the YouTube video.'):('Ready: '+song.name+'. Tap ▶ inside the YouTube video.');
- }
- choices.forEach((b,n)=>b.addEventListener('click',()=>showSong(n,true)));
- prev.addEventListener('click',()=>showSong(index-1,true));
- next.addEventListener('click',()=>showSong(index+1,true));
- play.addEventListener('click',()=>showSong(index,true));
+  const tracks=[
+    {name:'Digger Funk',id:'LwZ0IbDcIac'},
+    {name:'Shape of You Hardtekk',id:'1J01N9hv_GY'}
+  ];
+  const player=document.getElementById('sgYTPlayer');
+  const watch=document.getElementById('sgYTWatchLink');
+  const label=document.getElementById('sgYTNowPlaying');
+  const choices=[document.getElementById('sgYTChoose0'),document.getElementById('sgYTChoose1')];
+  if(!player||!watch||!label||choices.some(x=>!x))return;
+  let index=0;
+  function choose(next) {
+    index=(next+tracks.length)%tracks.length;
+    const track=tracks[index];
+    // Avoid playing two audio sources at once; local Files recordings are separate from this panel.
+    for(const p of document.querySelectorAll('#sgRecoveredSongs video')){try{p.pause();}catch(e){}}
+    player.title=track.name+' YouTube player';
+    player.src='https://www.youtube-nocookie.com/embed/'+track.id+'?playsinline=1&rel=0&autoplay=1';
+    watch.href='https://www.youtube.com/watch?v='+track.id;
+    label.textContent='Selected: '+track.name+' — if autoplay is blocked, tap Play in the YouTube player';
+    choices.forEach((button,i)=>{
+      const selected=(i===index);
+      button.classList.toggle('sg-yt-selected',selected);
+      button.setAttribute('aria-pressed',String(selected));
+    });
+  }
+  choices.forEach((button,i)=>button.addEventListener('click',()=>choose(i)));
+  document.getElementById('sgYTPrev').addEventListener('click',()=>choose(index-1));
+  document.getElementById('sgYTNext').addEventListener('click',()=>choose(index+1));
+})();
+</script>
+
+<style id="sg2-style">
+#sg2-launch{background:linear-gradient(120deg,#7445e8,#176bba);color:white;border:1px solid #a8a2ff;border-radius:12px;padding:10px 14px;font-weight:800;cursor:pointer;margin:6px 0}#sg2{--accent:#a5a0ff;--panel:#17233a;position:fixed;inset:0;margin:auto;width:min(960px,96vw);max-height:90dvh;border:1px solid #6676a3;border-radius:22px;padding:0;background:#0c1527;color:#f5f7ff;box-shadow:0 25px 100px #0009;overflow:auto;font:15px/1.5 system-ui,sans-serif;z-index:99999}#sg2::backdrop{background:#040915ba}#sg2 *{box-sizing:border-box}#sg2[data-theme="ocean"]{--accent:#56e4df;--panel:#10313f;background:#08232f}#sg2[data-theme="sunset"]{--accent:#ffc78b;--panel:#3a253a;background:#281a30}#sg2[data-theme="forest"]{--accent:#b0f3a2;--panel:#203c2d;background:#142820}#sg2[data-motion="yes"] .sg2-head{background:linear-gradient(115deg,#28365e,#382654,#28365e);background-size:200% 100%;animation:sg2wave 12s ease infinite}@keyframes sg2wave{50%{background-position:100% 0}}@media(prefers-reduced-motion:reduce){#sg2 *{animation:none!important}}#sg2 .sg2-head{padding:22px;background:linear-gradient(120deg,#25345a,#35294c);position:relative}#sg2 h2,#sg2 h3{margin:0 0 10px;color:#fff;line-height:1.2}#sg2 p{margin:8px 0;color:#d2daec}#sg2 .sg2-close{position:absolute;right:12px;top:12px}#sg2 .sg2-tabs{display:flex;gap:6px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid #586385}#sg2 button{border:1px solid #63739c;background:#263550;color:#fff;border-radius:10px;padding:9px 12px;cursor:pointer;font:inherit;min-height:40px}#sg2 button:hover,#sg2 button[aria-selected="true"]{border-color:var(--accent);background:#40517d}#sg2 button:disabled{opacity:.45;cursor:default}#sg2 input,#sg2 select,#sg2 textarea{width:100%;background:#0a1324;color:#f4f7ff;border:1px solid #697897;border-radius:9px;padding:10px;font:inherit;margin:5px 0}#sg2 label{display:block;margin:8px 0}#sg2 .sg2-content{padding:16px}#sg2 .sg2-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}#sg2 .sg2-card{background:var(--panel);border:1px solid #43516b;border-radius:15px;padding:16px;min-width:0}#sg2 .sg2-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#sg2 .sg2-big{font-size:28px;font-weight:800;color:var(--accent)}#sg2 progress{width:100%;accent-color:var(--accent)}#sg2 .sg2-board{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:290px}#sg2 .sg2-board button{aspect-ratio:1;font-size:28px;font-weight:800}#sg2 .sg2-muted{font-size:13px;color:#bfcce5}#sg2 .sg2-status{min-height:24px;color:var(--accent);font-weight:700}#sg2 .sg2-score{display:grid;grid-template-columns:1fr auto;gap:6px;border-bottom:1px solid #44516a;padding:7px 0}#sg2 .sg2-card button{margin:3px 0}#sg2 .sg2-banner{padding:14px;border-radius:10px;border:2px solid var(--accent);background:#15213a}#sg2 .sg2-clock{font-size:42px;font-variant-numeric:tabular-nums;font-weight:800}
+</style>
+<dialog id="sg2" aria-label="Study Games upgrade hub"><div class="sg2-head"><button class="sg2-close" type="button" aria-label="Close upgrade hub">✕</button><div class="sg2-muted">STUDY GAMES • BY TONY</div><h2>Upgrade Hub 2.0</h2><div id="sg2-top"></div></div><nav class="sg2-tabs" aria-label="Upgrade sections"></nav><div class="sg2-content"></div><div class="sg2-status" role="status" style="padding:0 16px 12px"></div></dialog>
+<script id="sg2-script">
+(()=>{'use strict';
+const d=document.getElementById('sg2'),content=d.querySelector('.sg2-content'),tabs=d.querySelector('.sg2-tabs'),top=d.querySelector('#sg2-top'),status=d.querySelector('.sg2-status');
+const KEY='study-games-upgrade-v2',day=()=>new Date().toLocaleDateString('en-CA'),month=()=>new Date().getFullYear()+'-'+(new Date().getMonth()+1),week=()=>{const t=new Date();t.setHours(0,0,0,0);t.setDate(t.getDate()-(t.getDay()+6)%7);return t.toISOString().slice(0,10)};
+const defaults={xp:0,coins:0,name:'Player',avatar:'🚀',banner:'Explorer',theme:'default',motion:false,sound:false,owned:[],favorites:[],cards:[],notes:'',wins:0,played:0,correct:0,attempts:0,minutes:0,bestWpm:0,season:{id:month(),xp:0,claimed:[]},daily:'',weekly:{id:week(),count:0,claimed:false},scores:[],match:null,tournament:null,quiz:null};let s;try{s={...defaults,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{s={...defaults}};
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const $=id=>content.querySelector('#sg2-'+id);const ranks=['Bronze','Silver','Gold','Platinum','Diamond','Master','Grandmaster','Legend'],thresholds=[0,500,1500,3000,6000,12000,25000,50000];const base=()=>{try{return Math.max(0,Number(JSON.parse(localStorage.getItem('sgx-user-progress-v1')||'{}').xp)||0)}catch{return 0}};const xp=()=>s.xp+base();const rank=()=>ranks[thresholds.reduce((r,v,i)=>xp()>=v?i:r,0)];const level=()=>1+Math.floor(Math.sqrt(xp()/80));let view='Home',feedback='',timer=null,until=0,remaining=25*60,timerKind='focus',timerMins=25,cardIndex=0,flipped=false,typingStart=0,typingText='';
+function cycle(){if(s.season.id!==month())s.season={id:month(),xp:0,claimed:[]};if(s.weekly.id!==week())s.weekly={id:week(),count:0,claimed:false}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch{feedback='Storage unavailable; progress will last only for this session.'}d.dataset.theme=s.theme;d.dataset.motion=s.motion?'yes':'no';head()}
+function head(){top.textContent=`${s.avatar} ${s.name} • ${rank()} • Level ${level()} • ${xp().toLocaleString()} XP • ${s.coins} coins`}
+function say(m){feedback=m;status.textContent=m}
+function earn(n,c,why){cycle();s.xp+=n;s.coins+=c;s.season.xp+=n;s.weekly.count++;save();say(`${why} +${n} XP · +${c} coins`)}
+function card(title,body){return `<article class="sg2-card"><h3>${title}</h3>${body}</article>`}function btn(label,action){return `<button type="button" data-sg2-action="${esc(action)}">${esc(label)}</button>`}function setView(v){view=v;feedback='';render()}
+const sections=['Home','Games','Rank & season','Shop & profile','Study','Notebook & cards','Timer','Stats'];for(const v of sections){const b=document.createElement('button');b.type='button';b.textContent=v;b.dataset.sg2Tab=v;tabs.append(b)}
+const games=[['Snake','[data-game="snake"]'],['Tic-Tac-Toe','[data-game="ttt"]'],['Memory','[data-game="memory"]'],['Reaction Rush','[data-game="reaction"]'],['Connect Four','[data-sgx-game="connect4"]'],['2048','[data-sgx-game="numbers"]'],['Chess','[data-sgx-game="chess"]'],['Checkers','[data-sgx-game="checkers"]'],['Reversi','[data-sgx-game="reversi"]']];
+function render(){cycle();head();d.dataset.theme=s.theme;d.dataset.motion=s.motion?'yes':'no';for(const b of tabs.children)b.setAttribute('aria-selected',String(b.dataset.sg2Tab===view));status.textContent=feedback;let html='';
+if(view==='Home'){html=`<div class="sg2-grid">${card('Your profile',`<div class="sg2-banner"><div class="sg2-big">${esc(s.avatar)} ${esc(s.name)}</div>${esc(s.banner)} · ${rank()}</div><p>Study, play or take a break at your own pace.</p>${btn('Customize profile','tab:Shop & profile')}`)}${card('Your next rank',rankProgress()+btn('See season rewards','tab:Rank & season'))}${card('Weekly event',`<p>Finish 5 activities this week. Progress: ${Math.min(5,s.weekly.count)}/5.</p>${btn(s.weekly.claimed?'Reward claimed':'Claim 50 coins','weekly')}`)}${card('Optional daily bonus',`<p>Pick up 10 cosmetic coins once per day. No streak or penalty for missing a day.</p>${btn(s.daily===day()?'Already collected':'Collect bonus','daily')}`)}${card('Quick play',btn('Random arcade game','random')+btn('Practice vs bot','bot')+btn('Local tournament','tournament'))}${card('Study tools',btn('Start quiz','tab:Study')+btn('Flashcards','tab:Notebook & cards')+btn('Focus timer','tab:Timer'))}</div>`}
+if(view==='Games'){html=`<div class="sg2-grid">${card('Arcade library',games.map(([n],i)=>`<div class="sg2-row">${btn(n,'game:'+i)}${btn(s.favorites.includes(i)?'★':'☆','fav:'+i)}</div>`).join('')+btn('Random game','random'))}${card('Favorites',s.favorites.length?s.favorites.map(i=>games[i]?btn(games[i][0],'game:'+i):'').join(''):'<p>Tap a star to save a favorite.</p>')}${card('Ranked practice & save/resume',`<p>Local Tic-Tac-Toe with adjustable bot difficulty or a friend. Ranked XP comes from completed local matches; this is not online matchmaking.</p><label>Mode<select id="sg2-mode"><option>Bot — Easy</option><option>Bot — Medium</option><option>Bot — Hard</option><option>Same device</option></select></label>${btn('New match','newmatch')}${s.match&&!s.match.done?btn('Resume saved match','resume'):''}<div id="sg2-match"></div>`)}${card('Local tournament',`<p>Four-player bracket on this device; players report each result.</p>${btn('Start bracket','tournament')}<div id="sg2-bracket"></div>`)}${card('Online multiplayer',`<p>Open any two-player board game above and choose Online with friend. Private 8-digit rooms support Chess, Checkers, Connect Four, Reversi and Tic-Tac-Toe. Global rankings, cross-device accounts and verified online tournaments still require a backend.</p>`)}</div>`}
+if(view==='Rank & season'){const rewards=[100,300,600,1000,2000];html=`<div class="sg2-grid">${card('Rank ladder',rankProgress()+ranks.map((r,i)=>`<div class="sg2-score"><span>${xp()>=thresholds[i]?'✓ ':''}${r}</span><span>${thresholds[i].toLocaleString()} XP</span></div>`).join(''))}${card('Free season pass',`<p>Season ${esc(s.season.id)} · ${s.season.xp} season XP. Earn coins and optional cosmetics; no purchases.</p>`+rewards.map((n,i)=>`<div class="sg2-score"><span>${n} XP · ${30*(i+1)} coins</span>${s.season.claimed.includes(i)?'Claimed':btn(s.season.xp>=n?'Claim':'Locked','reward:'+i)}</div>`).join(''))}${card('Local leaderboard',(s.scores.length?s.scores.slice().sort((a,b)=>b.score-a.score).slice(0,10).map(a=>`<div class="sg2-score"><span>${esc(a.name)} · ${esc(a.game)}</span><span>${a.score}</span></div>`).join(''):'<p>No local scores yet. Finish a quiz, typing test or match.</p>')+`<p class="sg2-muted">Scores are browser-local, not global or cheat-proof.</p>`)}</div>`}
+if(view==='Shop & profile'){html=`<div class="sg2-grid">${card('Profile',`<label>Nickname<input id="sg2-name" maxlength="24" value="${esc(s.name)}"></label><label>Avatar<select id="sg2-avatar">${['🚀','🎮','📚','⚡','🦊','🌟'].map(a=>`<option ${a===s.avatar?'selected':''}>${a}</option>`).join('')}</select></label><label>Title<select id="sg2-banner">${['Explorer','Scholar','Arcade Ace','Legend'].filter((a,i)=>i===0||s.owned.includes(a)).map(a=>`<option ${a===s.banner?'selected':''}>${a}</option>`).join('')}</select></label>${btn('Save profile','profile')}`)}${card('Cosmetic shop',`<p>Balance: ${s.coins} virtual coins. No real money.</p>`+Object.entries(shop).map(([n,c])=>`<div class="sg2-score"><span>${esc(n)} · ${c} coins</span>${s.owned.includes(n)?'Owned':btn('Buy','buy:'+n)}</div>`).join(''))}${card('Appearance',`<label>Theme<select id="sg2-theme">${['default','ocean','sunset','forest'].filter(x=>x==='default'||s.owned.includes(x)).map(a=>`<option ${a===s.theme?'selected':''}>${a}</option>`).join('')}</select></label><label><input id="sg2-motion" type="checkbox" style="width:auto" ${s.motion?'checked':''}> Animated header</label><label><input id="sg2-sound" type="checkbox" style="width:auto" ${s.sound?'checked':''}> Menu sound</label>${btn('Apply appearance','appearance')}<p class="sg2-muted">Cosmetics apply to this hub only.</p>`)}</div>`}
+if(view==='Study'){html=`<div class="sg2-grid">${card('Practice quizzes',`<label>Subject<select id="sg2-subject">${Object.keys(bank).map(k=>`<option>${k}</option>`).join('')}</select></label><label>Mode<select id="sg2-quizmode"><option>Solo</option><option>Two players — same device</option></select></label>${btn('Start quiz','quiz')} ${s.quiz&&!s.quiz.done?btn('Resume quiz','resumequiz'):''}<div id="sg2-question"></div>`)}${card('Typing challenge',`<p>Type the passage as accurately as possible. No time pressure.</p><div id="sg2-typingprompt"></div><textarea id="sg2-typing" rows="3" placeholder="Type here" disabled></textarea>${btn('Start typing','typingstart')}${btn('Finish typing','typingfinish')}<p>Best: ${s.bestWpm} WPM</p>`)}${card('Study tutor',`<p>Open the existing Study Helper to ask questions. A connected AI service is needed for open-ended answers; never put a secret API key into public HTML.</p>${btn('Open Study Helper','helper')}<p>For offline practice use the quizzes and explanations here.</p>`)}</div>`}
+if(view==='Notebook & cards'){html=`<div class="sg2-grid">${card('Personal notebook',`<label>Notes<textarea id="sg2-notes" rows="9" placeholder="Write your notes here">${esc(s.notes)}</textarea></label>${btn('Save notes','notes')}<p class="sg2-muted">Stored on this browser only. Do not enter private information.</p>`)}${card('Flashcard generator',`<p>Enter one term and definition per line, separated by a colon. Example: Photosynthesis: Plants use light to make sugar.</p><textarea id="sg2-source" rows="5" placeholder="Term: Definition"></textarea>${btn('Generate cards','generate')}${btn('Generate from saved notes','gennotes')}<p>${s.cards.length} saved cards</p><div id="sg2-cardface"></div>${btn('Flip','flip')}${btn('Next','nextcard')}${btn('Remove current card','deletecard')}`)}</div>`}
+if(view==='Timer'){html=`<div class="sg2-grid">${card('Focus timer',`<div class="sg2-clock" id="sg2-clock">00:00</div><p id="sg2-timerlabel">${timerKind==='focus'?'Focus session':'Break'}</p><label>Session minutes<input id="sg2-duration" type="number" min="1" max="60" value="${timerMins}"></label>${btn('Start focus','focus')}${btn('Take 5-minute break','break')}${btn('Pause','pause')}${btn('Resume','resumeclock')}${btn('Reset','resetclock')}<p>Take breaks whenever you need them. Timer is not a restriction.</p>`)}</div>`}
+if(view==='Stats'){let badges=[['First match',s.played>=1],['First win',s.wins>=1],['Quiz scholar',s.correct>=10],['Focus finisher',s.minutes>=25],['Typing practice',s.bestWpm>=20],['Gold rank',xp()>=1500]];html=`<div class="sg2-grid">${card('Personal statistics',Object.entries({'Total XP':xp(),'Hub XP':s.xp,'Coins':s.coins,'Local matches':s.played,'Wins':s.wins,'Quiz correct':s.correct,'Quiz attempts':s.attempts,'Focus minutes':s.minutes,'Best typing WPM':s.bestWpm}).map(([k,v])=>`<div class="sg2-score"><span>${k}</span><b>${v}</b></div>`).join(''))}${card('Achievements & trophies',badges.map(([n,ok])=>`<p>${ok?'🏆':'○'} ${n}</p>`).join(''))}${card('Study accuracy',`<div class="sg2-big">${s.attempts?Math.round(100*s.correct/s.attempts):0}%</div><progress max="100" value="${s.attempts?100*s.correct/s.attempts:0}"></progress><p>Based on quiz answers in the upgrade hub.</p>`)}</div>`}
+content.innerHTML=html;if(view==='Games'){showMatch();showBracket()}if(view==='Study')showQuiz();if(view==='Notebook & cards')showCard();if(view==='Timer')tick();}
+function rankProgress(){const i=ranks.indexOf(rank()),next=thresholds[i+1];return `<div class="sg2-big">${rank()}</div><progress max="${next||thresholds[i]}" value="${Math.min(xp(),next||thresholds[i])}"></progress><p>${next?`${next-xp()} XP to ${ranks[i+1]}`:'Highest rank achieved'}</p>`}
+const shop={ocean:50,sunset:75,forest:100,Scholar:30,'Arcade Ace':60,Legend:150};
+function score(game,score){s.scores.push({name:s.name,game,score});s.scores=s.scores.slice(-100);save()}
+function openGame(i){const b=document.querySelector(games[i]?.[1]||'invalid');if(!b){say('This game is not available in the saved website.');return}d.close();b.click()}
+const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];function winner(b){for(const [a,c,e] of lines)if(b[a]&&b[a]===b[c]&&b[a]===b[e])return b[a];return b.every(Boolean)?'draw':null}function minimax(b,p){let w=winner(b);if(w)return w==='O'?10-b.filter(Boolean).length:w==='X'?b.filter(Boolean).length-10:0;let v=p==='O'?-99:99;for(let i=0;i<9;i++)if(!b[i]){b[i]=p;let n=minimax(b,p==='O'?'X':'O');b[i]='';v=p==='O'?Math.max(v,n):Math.min(v,n)}return v}
+function botMove(){let m=s.match;if(!m||m.done||m.turn!=='O'||m.mode==='Same device')return;let free=m.b.map((v,i)=>v?-1:i).filter(i=>i>=0);if(!free.length)return;let pick=free[Math.floor(Math.random()*free.length)];if(m.mode.includes('Hard')||m.mode.includes('Medium')&&Math.random()<.65){let best=-99;for(const i of free){m.b[i]='O';let n=minimax(m.b,'X');m.b[i]='';if(n>best){best=n;pick=i}}}move(pick,true)}
+function move(i,bot=false){let m=s.match;if(!m||m.done||m.b[i]||(!bot&&m.turn==='O'&&m.mode!=='Same device'))return;m.b[i]=m.turn;let w=winner(m.b);if(w){m.done=w;s.played++;if(w==='X')s.wins++;if(m.mode!=='Same device'){earn(w==='X'?40:w==='draw'?20:10,w==='X'?12:4,'Match finished');score('Tic-Tac-Toe',w==='X'?3:w==='draw'?1:0)}else{earn(15,4,'Local match completed')}}else m.turn=m.turn==='X'?'O':'X';save();showMatch();if(!w&&!bot)botMove()}
+function showMatch(){let n=$('match'),m=s.match;if(!n||!m)return;n.innerHTML=`<p>${m.done?(m.done==='draw'?'Draw':m.done+' wins'):m.turn+' to move'} · ${esc(m.mode)}</p><div class="sg2-board">${m.b.map((v,i)=>`<button data-sg2-action="move:${i}" aria-label="Square ${i+1}" ${v||m.done?'disabled':''}>${esc(v||'·')}</button>`).join('')}</div>`}
+function showBracket(){let n=$('bracket'),t=s.tournament;if(!n||!t)return;let a=t.winners;n.innerHTML=`<p>Semifinal 1: Player 1 vs Player 2</p>${a[0]?`Winner: ${esc(a[0])}`:btn('Player 1','semi:0:1')+btn('Player 2','semi:0:2')}<p>Semifinal 2: Player 3 vs Player 4</p>${a[1]?`Winner: ${esc(a[1])}`:btn('Player 3','semi:1:3')+btn('Player 4','semi:1:4')}${a[0]&&a[1]?`<p>Final: ${esc(a[0])} vs ${esc(a[1])}</p>${t.champion?'🏆 '+esc(t.champion):btn(a[0],'final:0')+btn(a[1],'final:1')}`:''}`}
+const bank={Math:[['What is 8 × 7?',['54','56','64'],'56','8 groups of 7 equal 56.'],['What is 3/4 as a decimal?',['0.75','0.34','0.25'],'0.75','Divide 3 by 4.'],['Solve x + 9 = 15.',['6','24','5'],'6','Subtract 9 from both sides.'],['Area of a rectangle 5 by 6?',['11','30','22'],'30','Length times width.']],Science:[['Which organ pumps blood?',['Lungs','Heart','Brain'],'Heart','The heart circulates blood.'],['What do plants use to make sugars?',['Light','Sound','Sand'],'Light','Photosynthesis uses light energy.'],['Water freezes at what Celsius temperature?',['0','32','100'],'0','At standard pressure, water freezes at 0°C.'],['Which planet is closest to the Sun?',['Earth','Mars','Mercury'],'Mercury','Mercury is the innermost planet.']],Spelling:[['Which spelling is correct?',['Definately','Definitely','Definatly'],'Definitely','Definitely contains finite.'],['Which spelling is correct?',['Necessary','Neccessary','Necesary'],'Necessary','One c and two s letters.'],['Which spelling is correct?',['Separate','Seperate','Seperrate'],'Separate','Separate has a in the middle.'],['Which spelling is correct?',['Recieve','Receive','Receeve'],'Receive','In receive, e comes before i.']],Trivia:[['How many sides does a hexagon have?',['5','6','8'],'6','Hex means six.'],['Which ocean is largest?',['Atlantic','Pacific','Indian'],'Pacific','The Pacific has the largest surface area.'],['What instrument has keys and pedals?',['Piano','Flute','Violin'],'Piano','A piano has keys and usually pedals.'],['How many days in a leap year?',['365','366','364'],'366','February has 29 days.']]};
+function showQuiz(){let n=$('question'),q=s.quiz;if(!n||!q)return;if(q.done){n.innerHTML=`<p>Finished! ${q.two?'Player 1: '+q.scores[0]+' · Player 2: '+q.scores[1]:'Score: '+q.scores[0]+' / '+q.ids.length}</p>`;return}let item=bank[q.subject][q.ids[q.i]];n.innerHTML=`<p>${q.i+1}/${q.ids.length} ${q.two?'· Player '+(q.i%2+1):''}</p><strong>${esc(item[0])}</strong><div class="sg2-row">${item[1].map((a,i)=>btn(a,'answer:'+i)).join('')}</div>`}
+function answer(i){const q=s.quiz;if(!q||q.done)return;let item=bank[q.subject][q.ids[q.i]],ok=item[1][i]===item[2];s.attempts++;if(ok){s.correct++;q.scores[q.two?q.i%2:0]++;earn(15,3,'Correct!')}q.i++;if(q.i>=q.ids.length){q.done=true;score(q.subject+' quiz',q.scores[0]+q.scores[1]);}save();showQuiz();say((ok?'Correct! ':'Answer: '+item[2]+'. ')+item[3]+(q.done?' Quiz complete.':''))}
+function showCard(){let n=$('cardface');if(!n)return;if(!s.cards.length){n.textContent='No cards yet.';return}cardIndex=(cardIndex+s.cards.length)%s.cards.length;let c=s.cards[cardIndex];n.innerHTML=`<div class="sg2-banner"><div class="sg2-muted">${cardIndex+1}/${s.cards.length} · ${flipped?'Definition':'Term'}</div><p>${esc(flipped?c[1]:c[0])}</p></div>`}
+function generate(text){let cards=text.split(/\n/).map(l=>{let i=l.indexOf(':');return i>0?[l.slice(0,i).trim(),l.slice(i+1).trim()]:null}).filter(a=>a&&a[0]&&a[1]);for(let c of cards)if(!s.cards.some(x=>x[0]===c[0]&&x[1]===c[1]))s.cards.push(c.map(x=>x.slice(0,500)));s.cards=s.cards.slice(0,200);save();render();say(cards.length?`Processed ${cards.length} term-definition lines.`:'Use one term: definition per line.')}
+function tick(){if(until){remaining=Math.max(0,Math.ceil((until-Date.now())/1000));if(!remaining){clearInterval(timer);timer=null;until=0;if(timerKind==='focus'){s.minutes+=timerMins;earn(25,5,'Focus complete. Take a break if you like.')}else say('Break finished. Continue only when ready.')}}let n=$('clock');if(n)n.textContent=String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0')}
+function clock(kind){clearInterval(timer);timerKind=kind;timerMins=Math.max(1,Math.min(60,Number($('duration')?.value)||25));remaining=(kind==='break'?5:timerMins)*60;until=Date.now()+remaining*1000;timer=setInterval(tick,250);render()}
+function ping(){if(!s.sound)return;try{let A=window.AudioContext||window.webkitAudioContext,a=new A(),o=a.createOscillator(),g=a.createGain();o.frequency.value=440;g.gain.value=.025;o.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+.05);o.onended=()=>a.close()}catch{}}
+function act(a){const [k,v,w]=a.split(':');switch(k){case'tab':setView(v);break;case'daily':if(s.daily===day())return say('Already collected.');s.daily=day();s.coins+=10;save();render();say('10 coins collected.');break;case'weekly':cycle();if(s.weekly.claimed||s.weekly.count<5)return say('Complete 5 activities first, or reward already claimed.');s.weekly.claimed=true;s.coins+=50;save();render();say('Weekly reward collected.');break;case'reward':{let i=Number(v),req=[100,300,600,1000,2000][i];if(s.season.xp<req||s.season.claimed.includes(i))return say('Not available yet.');s.season.claimed.push(i);s.coins+=30*(i+1);save();render();say('Season reward claimed.');break}case'game':openGame(Number(v));break;case'random':openGame(Math.floor(Math.random()*6));break;case'fav':{let i=Number(v);s.favorites=s.favorites.includes(i)?s.favorites.filter(x=>x!==i):[...s.favorites,i];save();render();break}case'bot':setView('Games');$('mode').focus();break;case'newmatch':s.match={b:Array(9).fill(''),turn:'X',mode:$('mode').value,done:false};save();showMatch();break;case'resume':showMatch();botMove();break;case'move':move(Number(v));break;case'tournament':s.tournament={winners:['',''],champion:''};save();setView('Games');showBracket();break;case'semi':if(!s.tournament.winners[Number(v)])s.tournament.winners[Number(v)]='Player '+w;save();showBracket();break;case'final':if(!s.tournament.champion)s.tournament.champion=s.tournament.winners[Number(v)];save();showBracket();break;case'profile':s.name=$('name').value.trim().slice(0,24)||'Player';s.avatar=$('avatar').value;s.banner=$('banner').value;save();render();say('Profile saved.');break;case'buy':if(s.owned.includes(v)||!(v in shop)||s.coins<shop[v])return say('Already owned or not enough coins.');s.coins-=shop[v];s.owned.push(v);save();render();say('Cosmetic unlocked.');break;case'appearance':s.theme=$('theme').value;s.motion=$('motion').checked;s.sound=$('sound').checked;save();render();say('Appearance saved.');break;case'quiz':{let subject=$('subject').value,two=$('quizmode').selectedIndex===1;s.quiz={subject,two,i:0,ids:[0,1,2,3].sort(()=>Math.random()-.5),scores:[0,0],done:false};save();showQuiz();break}case'resumequiz':showQuiz();break;case'answer':answer(Number(v));break;case'typingstart':typingText=['Practice makes progress when you take time to learn.','A curious mind asks questions and explores new ideas.','Small steps can lead to a big improvement.'][Math.floor(Math.random()*3)];$('typingprompt').textContent=typingText;$('typing').disabled=false;$('typing').value='';$('typing').focus();typingStart=Date.now();break;case'typingfinish':{if(!typingStart)return say('Start the typing challenge first.');let typed=$('typing').value,matched=Array.from(typed).filter((c,i)=>c===typingText[i]).length,accuracy=matched/Math.max(typed.length,typingText.length),mins=Math.max(1/60,(Date.now()-typingStart)/60000),wpm=Math.round(matched/5/mins);typingStart=0;$('typing').disabled=true;s.bestWpm=Math.max(s.bestWpm,wpm);earn(10,2,'Typing practice');score('Typing WPM',wpm);say(`${wpm} WPM · ${Math.round(accuracy*100)}% accuracy`);break}case'helper':{let b=document.getElementById('sg-ai-launch');if(b){d.close();b.click()}else say('Study Helper unavailable in this version.');break}case'notes':s.notes=$('notes').value.slice(0,50000);save();say('Notes saved.');break;case'generate':generate($('source').value);break;case'gennotes':s.notes=$('notes').value.slice(0,50000);generate(s.notes);break;case'flip':flipped=!flipped;showCard();break;case'nextcard':cardIndex++;flipped=false;showCard();break;case'deletecard':if(s.cards.length){s.cards.splice(cardIndex,1);cardIndex=0;flipped=false;save();render()}break;case'focus':clock('focus');break;case'break':clock('break');break;case'pause':tick();clearInterval(timer);timer=null;until=0;say('Timer paused.');break;case'resumeclock':if(!until&&remaining>0){until=Date.now()+remaining*1000;timer=setInterval(tick,250);say('Timer resumed.')}break;case'resetclock':clearInterval(timer);timer=null;until=0;remaining=timerMins*60;tick();break}}
+function open(){if(!d.open)d.showModal();render()}
+const launch=document.createElement('button');launch.id='sg2-launch';launch.type='button';launch.textContent='⚡ Upgrade Hub 2.0';launch.addEventListener('click',open);const header=document.querySelector('.header-actions');if(header)header.prepend(launch);else document.body.prepend(launch);const menu=document.getElementById('siteMenu');if(menu){const b=document.createElement('button');b.type='button';b.className='menu-link';b.textContent='⚡ Upgrade Hub 2.0';b.addEventListener('click',()=>{document.getElementById('menuClose')?.click();open()});menu.insertBefore(b,menu.querySelector('.menu-footnote'))}
+d.querySelector('.sg2-close').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.sg2Tab){ping();setView(b.dataset.sg2Tab)}else if(b.dataset.sg2Action){ping();act(b.dataset.sg2Action)}});head();
 })();
 </script>
 
